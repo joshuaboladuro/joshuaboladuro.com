@@ -4,12 +4,13 @@
       "title": "Artificial Intelligence Engineer",
       "company": "JPMorganChase",
       "dates": "Mar 2026 to now",
+      "story": "Joshua researches, evaluates and implements small language models, and uses them to replace larger ones where they can cut cost and response time without losing quality. He also developed and optimised an agentic AI chatbot for employees, and works on the evaluation, conversation analytics and AWS infrastructure behind it.",
       "points": [
-        "Research, evaluate and implement small language models, replacing large ones on suitable workloads to cut cost and latency while keeping quality.",
-        "Benchmark and select models, matching each task to the smallest one that meets the quality bar.",
-        "Developed and optimised an AI-powered employee chatbot built around agentic AI.",
-        "Work on LLM evaluation workflows and conversation analytics to improve how people use it.",
-        "Contribute to orchestration and enterprise-scale chatbot infrastructure using Python, APIs and AWS."
+        "Researches, evaluates and implements small language models, replacing larger ones where this reduces cost and latency without losing quality.",
+        "Benchmarks models and matches each task to the smallest one that meets the required quality.",
+        "Developed and optimised an AI chatbot for employees, built around agentic AI.",
+        "Works on LLM evaluation and conversation analytics to improve how employees use the chatbot.",
+        "Contributes to orchestration and enterprise-scale infrastructure using Python, APIs and AWS."
       ],
       "skills": [
         "Python",
@@ -24,11 +25,12 @@
       "title": "Data Engineer",
       "company": "JPMorganChase",
       "dates": "Oct 2024 to Mar 2026",
+      "story": "Joshua built and maintained the data pipelines behind the firm's AI data products, using Python, PySpark, SQL, Databricks and AWS. He also worked with the AI features in Databricks, including Genie and the AI Playground, and improved the quality and performance of the data those systems depend on.",
       "points": [
         "Built and maintained data pipelines and transformations for AI data products.",
-        "Used Python, Databricks, PySpark, SQL and AWS for efficient ETL workflows.",
+        "Developed ETL workflows using Python, PySpark, SQL, Databricks and AWS.",
         "Worked with the AI features in Databricks, including Genie and the AI Playground.",
-        "Improved data quality and performance to give modern AI systems a solid base."
+        "Improved the quality and performance of the data that AI systems depend on."
       ],
       "skills": [
         "Python",
@@ -43,11 +45,12 @@
       "title": "Junior Product Owner",
       "company": "JPMorganChase",
       "dates": "Sep 2023 to Oct 2024",
+      "story": "Joshua worked on an AI real estate product used across the firm, where he delivered features that made it easier to use. He analysed usage statistics to decide what to improve, presented roadmaps to senior management, and travelled to Dallas, Texas, for his global team's offsite.",
       "points": [
-        "Worked as a Junior Product Owner on a firm-wide AI real estate product.",
-        "Delivered features that made it easier to use across the firm.",
-        "Analysed usage statistics to drive improvements, and presented roadmaps to senior management.",
-        "Joined the global team offsite in Dallas, Texas."
+        "Worked on an AI real estate product used across the firm, delivering features that made it easier to use.",
+        "Analysed usage statistics to decide which improvements to make.",
+        "Presented product roadmaps to senior management.",
+        "Travelled to Dallas, Texas, for the global team's offsite."
       ],
       "skills": [
         "Product ownership",
@@ -58,9 +61,10 @@
       "title": "Financial Analyst",
       "company": "NHS",
       "dates": "Dec 2021 to Aug 2023",
+      "story": "Joshua went straight from school into a full-time finance role at the NHS, where he supported management accounting and worked with stakeholders across the organisation.",
       "points": [
         "Supported NHS finance through management accounting and stakeholder engagement.",
-        "Went straight from school into a full-time role, building commercial discipline and a strong work ethic."
+        "Moved straight from school into a full-time finance role."
       ],
       "skills": [
         "Data analysis"

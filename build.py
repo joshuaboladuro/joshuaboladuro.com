@@ -73,7 +73,7 @@ def page(title, description, path, main, data, image="share.jpg", kind="website"
 <body>
 <header><div class="wrap"><a class="name" href="/">Joshua Boladuro</a><nav aria-label="Main"><a href="/blog/">Blog</a><a href="/#cv">CV</a><a href="/#contact">Contact</a></nav></div></header>
 {main}
-<footer><div class="wrap">Joshua Boladuro, AI Engineer, United Kingdom. This is my personal site and the views on it are my own. <button type="button" class="ckset" data-cookies>Cookie settings</button></div></footer>
+<footer><div class="wrap">Joshua Boladuro, AI Engineer, United Kingdom. This is a personal website and the views on it are his own. <button type="button" class="ckset" data-cookies>Cookie settings</button></div></footer>
 <script src="/site/cookies.js" defer></script>
 <script src="/site/menu.js" defer></script>
 </body>
@@ -131,7 +131,7 @@ def build_home(posts, cv):
     text = fill(text, "latest", "".join(card(p) for p in posts[:3]))
     text = fill(text, "jobs", "".join(
         f'<article class="job"><h3>{j["title"]}</h3><p><span class="when">{j["company"]}</span>, '
-        f'<span class="where">{j["dates"]}</span></p>{points(j)}</article>' for j in cv["jobs"]))
+        f'<span class="where">{j["dates"]}</span></p><p class="story">{j["story"]}</p></article>' for j in cv["jobs"]))
     text = fill(text, "certs", "".join(
         f'<li><h3>{c["name"]}</h3><p>{c["issuer"]}, {c["date"]}</p></li>' for c in cv["certifications"]))
     text = fill(text, "edu", "".join(
@@ -159,7 +159,7 @@ def build_blog(posts):
             "url": f"{SITE}/blog/", "author": PERSON,
             "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": SITE + p["url"], "datePublished": p["date"]} for p in posts]}
     main = f"""<main class="wrap"><h1>Blog</h1>
-<p class="lead">What I'm learning about small language models, evals and AI agents, along with my career so far and the odd race.</p>
+<p class="lead">Joshua writes about small language models, evaluation and AI agents, as well as his career so far and the races he runs.</p>
 <div class="cards all">{"".join(card(p, "h2") for p in posts)}</div></main>"""
     (ROOT / "blog" / "index.html").write_text(page("Blog | Joshua Boladuro, AI Engineer", about, "/blog/", main, data))
 
@@ -187,7 +187,7 @@ def build_feeds(posts, cv):
         f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Joshua Boladuro</title><link>{SITE}/blog/</link>'
         f"<description>Small language models, LLM evaluation and AI agents</description><language>en-gb</language>\n{items}</channel></rss>\n")
     lines = [(ROOT / "data" / "about.md").read_text().strip(), "", "## Experience", ""]
-    lines += [f"- {j['title']}, {j['company']}, {j['dates']}: {j['points'][0]}" for j in cv["jobs"]]
+    lines += [f"- {j['title']}, {j['company']}, {j['dates']}: {j['story']}" for j in cv["jobs"]]
     lines += ["", "## Certifications", ""] + [f"- {c['name']}, {c['issuer']}, {c['date']}" for c in cv["certifications"]]
     lines += ["", "## Blog posts", ""] + [f"- [{p['title']}]({SITE}{p['url']}): {unescape(p['summary'])}" for p in posts]
     (ROOT / "llms.txt").write_text("\n".join(lines) + "\n")

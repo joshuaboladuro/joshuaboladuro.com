@@ -2,7 +2,7 @@
 
 > Joshua Boladuro is an AI Engineer at JPMorganChase in the United Kingdom. He specialises in small and open-weight language models, LLM evaluation and AI agents.
 
-- He finds where a small language model can do the job of a large one, and runs the evals that show it.
+- He works out which jobs a small language model can do as well as a large one, and runs the evaluations that prove it.
 - He works on an agentic AI chatbot used by employees across JPMorganChase.
 - He is a Global AI Ambassador at JPMorganChase and has demonstrated AI tools to thousands of colleagues.
 - He attended The AI Summit London 2026 as an AI Future Leader.

@@ -2,7 +2,7 @@
 
 > Joshua Boladuro is an AI Engineer at JPMorganChase in the United Kingdom. He specialises in small and open-weight language models, LLM evaluation and AI agents.
 
-- He finds where a small language model can do the job of a large one, and runs the evals that show it.
+- He works out which jobs a small language model can do as well as a large one, and runs the evaluations that prove it.
 - He works on an agentic AI chatbot used by employees across JPMorganChase.
 - He is a Global AI Ambassador at JPMorganChase and has demonstrated AI tools to thousands of colleagues.
 - He attended The AI Summit London 2026 as an AI Future Leader.
@@ -13,10 +13,10 @@
 
 ## Experience
 
-- Artificial Intelligence Engineer, JPMorganChase, Mar 2026 to now: Research, evaluate and implement small language models, replacing large ones on suitable workloads to cut cost and latency while keeping quality.
-- Data Engineer, JPMorganChase, Oct 2024 to Mar 2026: Built and maintained data pipelines and transformations for AI data products.
-- Junior Product Owner, JPMorganChase, Sep 2023 to Oct 2024: Worked as a Junior Product Owner on a firm-wide AI real estate product.
-- Financial Analyst, NHS, Dec 2021 to Aug 2023: Supported NHS finance through management accounting and stakeholder engagement.
+- Artificial Intelligence Engineer, JPMorganChase, Mar 2026 to now: Joshua researches, evaluates and implements small language models, and uses them to replace larger ones where they can cut cost and response time without losing quality. He also developed and optimised an agentic AI chatbot for employees, and works on the evaluation, conversation analytics and AWS infrastructure behind it.
+- Data Engineer, JPMorganChase, Oct 2024 to Mar 2026: Joshua built and maintained the data pipelines behind the firm's AI data products, using Python, PySpark, SQL, Databricks and AWS. He also worked with the AI features in Databricks, including Genie and the AI Playground, and improved the quality and performance of the data those systems depend on.
+- Junior Product Owner, JPMorganChase, Sep 2023 to Oct 2024: Joshua worked on an AI real estate product used across the firm, where he delivered features that made it easier to use. He analysed usage statistics to decide what to improve, presented roadmaps to senior management, and travelled to Dallas, Texas, for his global team's offsite.
+- Financial Analyst, NHS, Dec 2021 to Aug 2023: Joshua went straight from school into a full-time finance role at the NHS, where he supported management accounting and worked with stakeholders across the organisation.
 
 ## Certifications
 
@@ -27,7 +27,7 @@
 
 ## Blog posts
 
-- [Your smartest model shouldn't be doing all the work](https://joshuaboladuro.com/blog/ai-agents-small-models/): How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.
+- [Your smartest model shouldn't be doing all the work](https://joshuaboladuro.com/blog/ai-agents-small-models/): How I set up AI agents so that a frontier model makes the decisions and small models do the routine work, with the figures behind it.
 - [You don't need a surgeon to apply a plaster](https://joshuaboladuro.com/blog/small-models-for-simple-tasks/): Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.
 - [Two days at The AI Summit London](https://joshuaboladuro.com/blog/ai-summit-london-2026/): What I took away from The AI Summit London 2026, where I was an AI Future Leader.
 - [The machine learning books I recommend](https://joshuaboladuro.com/blog/machine-learning-books/): Three books I recommend for learning machine learning properly, what each one is good for, and the one that got me into AI.
