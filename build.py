@@ -36,8 +36,9 @@ def fill(text, name, html):
 
 
 def card(post, level="h3"):
+    style = f' style="object-position:{post["focus"]}"' if "focus" in post else ""
     return (
-        f'<article class="card"><img loading="lazy" src="/img/{post["image"]}.webp" alt="{escape(post["alt"])}">'
+        f'<article class="card"><img loading="lazy" src="/img/{post["image"]}.webp" alt="{escape(post["alt"])}"{style}>'
         f'<{level}><a href="{post["url"]}">{escape(post["title"], False)}</a></{level}><p>{escape(post["summary"], False)}</p>'
         f'<time datetime="{post["date"]}">{nice(post["date"])}</time></article>'
     )
@@ -98,7 +99,7 @@ def post_page(post, others):
 <h1>{escape(post["title"], False)}</h1>
 <p class="lead">{escape(post["summary"], False)}</p>
 <p class="meta">By <a href="/">Joshua Boladuro</a>, {post["minutes"]} minute read. {when}</p>
-<img class="cover" src="/img/{post["image"]}.webp" alt="{escape(post["alt"])}">
+<img class="cover{" whole" if post.get("shape") == "whole" else ""}" src="/img/{post["image"]}.webp" alt="{escape(post["alt"])}">
 <div class="body">
 {post["body"]}
 </div>

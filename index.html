@@ -43,6 +43,7 @@ section.wrap{padding-block:clamp(64px,9vw,120px)}
 .hero nav a{text-decoration:none;padding-block:10px}
 .hero nav a:hover{text-decoration:underline}
 .hero .say{margin-block:auto;width:34%;padding-bottom:56px}
+@media(min-width:1081px){.hero .wrap{max-width:none;padding-inline:clamp(24px,2.6vw,64px)}.hero .say{width:33%;max-width:560px}}
 h1{font-size:clamp(50px,6.2vw,96px)}
 .hero .lead{font-size:clamp(18px,1.55vw,22px);line-height:1.45;margin-top:20px;font-weight:500}
 .hero .me{display:none}
@@ -214,7 +215,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 </style>
 <section class="wrap" id="blog">
   <h2>From my blog</h2>
-  <div class="cards"><!--latest--><article class="card"><img loading="lazy" src="/img/cover-agents.webp" alt="Drawing of one large model connected to three small ones"><h3><a href="/blog/ai-agents-small-models/">Your smartest model shouldn't be doing all the work</a></h3><p>How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.</p><time datetime="2026-12-18">18 December 2026</time></article><article class="card"><img loading="lazy" src="/img/cover-plaster.webp" alt="Drawing of a plaster"><h3><a href="/blog/small-models-for-simple-tasks/">You don't need a surgeon to apply a plaster</a></h3><p>Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.</p><time datetime="2026-11-17">17 November 2026</time></article><article class="card"><img loading="lazy" src="/img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London"><h3><a href="/blog/ai-summit-london-2026/">Two days at The AI Summit London</a></h3><p>What I took away from The AI Summit London 2026, where I was an AI Future Leader.</p><time datetime="2026-06-15">15 June 2026</time></article><!--/latest--></div>
+  <div class="cards"><!--latest--><article class="card"><img loading="lazy" src="/img/cover-agents.webp" alt="Drawing of one large model connected to three small ones"><h3><a href="/blog/ai-agents-small-models/">Your smartest model shouldn't be doing all the work</a></h3><p>How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.</p><time datetime="2026-12-18">18 December 2026</time></article><article class="card"><img loading="lazy" src="/img/surgeon-plaster.webp" alt="A large robot surgeon with six arms and a small robot, each putting a plaster on a teddy bear" style="object-position:50% 66%"><h3><a href="/blog/small-models-for-simple-tasks/">You don't need a surgeon to apply a plaster</a></h3><p>Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.</p><time datetime="2026-11-17">17 November 2026</time></article><article class="card"><img loading="lazy" src="/img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London"><h3><a href="/blog/ai-summit-london-2026/">Two days at The AI Summit London</a></h3><p>What I took away from The AI Summit London 2026, where I was an AI Future Leader.</p><time datetime="2026-06-15">15 June 2026</time></article><!--/latest--></div>
   <a class="btn" href="/blog/">Read all my posts</a>
 </section>
 
@@ -252,9 +253,9 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 <div class="end"><section class="wrap" id="contact"><div class="in">
   <div>
     <h2>Say hello</h2>
-    <p>I'm always up for a conversation about small and open-weight models, AI costs, LLM evaluation or agentic systems. Or running.</p>
+    <p>I'm always up for a conversation about small and open-weight models, AI costs, LLM evaluation or agentic systems. Or running. If it's about anything else, feel free to message me too.</p>
     <ul>
-      <li><a href="mailto:joshb971@outlook.com">joshb971@outlook.com</a></li>
+      <li><a href="mailto:joshuaboladuro@gmail.com">joshuaboladuro@gmail.com</a></li>
       <li><a href="https://www.linkedin.com/in/joshua-boladuro" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="https://github.com/joshuaboladuro" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
@@ -301,7 +302,7 @@ dialog[open] .f3{animation:unfold .55s .75s cubic-bezier(.3,.8,.4,1) both}
   <div class="bar"><strong>My CV</strong><span><button id="print" hidden>Save as PDF</button> <button class="x" id="close">Close</button></span></div>
   <div class="paper" id="paper">
     <div class="fold f1">
-      <div class="cvh"><div><h2>Joshua Boladuro</h2><p class="t">AI Engineer, JPMorganChase</p><p class="c">United Kingdom<br>joshb971@outlook.com<br>linkedin.com/in/joshua-boladuro<br>github.com/joshuaboladuro</p></div><img src="/img/portrait.webp" alt="Portrait of Joshua"></div>
+      <div class="cvh"><div><h2>Joshua Boladuro</h2><p class="t">AI Engineer, JPMorganChase</p><p class="c">United Kingdom<br>joshuaboladuro@gmail.com<br>linkedin.com/in/joshua-boladuro<br>github.com/joshuaboladuro</p></div><img src="/img/portrait.webp" alt="Portrait of Joshua"></div>
       <p class="cvp">AI Engineer specialising in small and open-weight language models: evaluating them, configuring them, and replacing large models wherever a smaller one meets the quality bar. Over three years on AI products at JPMorganChase, across product ownership, data engineering and AI engineering, after starting full-time work in NHS finance at 18.</p>
       <h3 style="margin-top:30px">Skills</h3>
       <p class="hint" id="hint" aria-live="polite">Tap a skill to see where I've used it.</p>
