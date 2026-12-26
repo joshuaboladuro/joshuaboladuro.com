@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your smartest model shouldn't be doing all the work | Joshua Boladuro</title>
+<meta name="description" content="How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.">
+<meta name="author" content="Joshua Boladuro">
+<link rel="canonical" href="https://joshuaboladuro.com/blog/ai-agents-small-models/">
+<link rel="icon" href="/img/portrait.webp">
+<link rel="alternate" type="application/rss+xml" title="Joshua Boladuro's blog" href="/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://joshuaboladuro.com/blog/ai-agents-small-models/">
+<meta property="og:title" content="Your smartest model shouldn&#x27;t be doing all the work | Joshua Boladuro">
+<meta property="og:description" content="How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.">
+<meta property="og:image" content="https://joshuaboladuro.com/img/cover-agents.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Your smartest model shouldn't be doing all the work", "description": "How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.", "datePublished": "2026-12-18", "dateModified": "2026-12-26", "image": "https://joshuaboladuro.com/img/cover-agents.webp", "keywords": "AI agents, Small language models, LLM evaluation", "author": {"@type": "Person", "@id": "https://joshuaboladuro.com/#joshua", "name": "Joshua Boladuro", "url": "https://joshuaboladuro.com/"}, "publisher": {"@type": "Person", "@id": "https://joshuaboladuro.com/#joshua", "name": "Joshua Boladuro", "url": "https://joshuaboladuro.com/"}, "mainEntityOfPage": "https://joshuaboladuro.com/blog/ai-agents-small-models/", "sameAs": "https://www.linkedin.com/feed/update/urn:li:activity:7539754389368901633/"}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap">
+<link rel="stylesheet" href="/blog/blog.css">
+</head>
+<body>
+<header><div class="wrap"><a class="name" href="/">Joshua Boladuro</a><nav aria-label="Main"><a href="/blog/">Blog</a><a href="/#cv">CV</a><a href="/#contact">Contact</a></nav></div></header>
+<main class="wrap">
+<article class="post">
+<h1>Your smartest model shouldn't be doing all the work</h1>
+<p class="lead">How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.</p>
+<p class="meta">By <a href="/">Joshua Boladuro</a>, 2 minute read. First shared on LinkedIn on 18 December 2026. Updated for this site on 26 December 2026.</p>
+<img class="cover" src="/img/cover-agents.webp" alt="Drawing of one large model connected to three small ones">
+<div class="body">
+<p>When an AI agent works on a long task, a lot of what it does is reading files, running tests and searching. If your most expensive model does all of that itself, you pay top price for the legwork.</p>
+<p>The setup I prefer gives a frontier model the judgement and small models the legwork.</p>
+<figure class="flow"><svg viewBox="0 0 720 300" role="img" aria-label="A frontier model hands search, tests and file reading to three small models, which send back short summaries">
+<g fill="none" stroke="#8a97b0" stroke-width="2.5"><path d="M360 104C360 160 130 140 130 196M360 104v92M360 104c0 56 230 36 230 92"/></g>
+<rect x="235" y="24" width="250" height="80" rx="18" fill="#17213d"/><text x="360" y="58" fill="#fff" font-size="21" font-weight="700" text-anchor="middle">Frontier model</text><text x="360" y="84" fill="#d9e1ee" font-size="17" text-anchor="middle">Plans, decides, checks</text>
+<g fill="#cfeafb"><rect x="30" y="196" width="200" height="80" rx="18"/><rect x="260" y="196" width="200" height="80" rx="18"/><rect x="490" y="196" width="200" height="80" rx="18"/></g>
+<g fill="#121a30" text-anchor="middle" font-size="19" font-weight="700"><text x="130" y="231">Search</text><text x="360" y="231">Run tests</text><text x="590" y="231">Read files</text></g>
+<g fill="#3f4a60" text-anchor="middle" font-size="16"><text x="130" y="256">Small model</text><text x="360" y="256">Small model</text><text x="590" y="256">Small model</text></g></svg><figcaption>Jobs go down with only the tools they need. Short summaries come back up.</figcaption></figure>
+<h2>One model owns the plan</h2>
+<p>A single frontier model plans the work, makes the decisions and checks the result. It stays in charge of every task, so there's never a question about which agent has the final say.</p>
+<h2>Each helper gets one job and few tools</h2>
+<p>A sub-agent gets one focused job in its own context window, and only the tools that job needs. A search agent has no reason to be able to edit a file.</p>
+<p>I route by how hard a job is, and the type of job matters less. Finding every place a function is called is easy for a small model. Working out which of 40 documents matters to a vague question takes judgement, so that search goes to a stronger model.</p>
+<h2>Summaries come back with a way to check them</h2>
+<p>Each helper returns a short summary with its evidence and any errors, which keeps thousands of lines of output away from the main model. The detail that makes this work in practice is having each summary point back to the raw output, such as the file path or the log. If something looks off, the main model can go and look.</p>
+<h2>What it saves, and what it costs you</h2>
+<p>The best evidence I've seen is <a href="https://arxiv.org/abs/2611.33098">Delegent, a preprint from November 2026</a>. On 50 long coding tasks, the frontier model solved 29 on its own. With a 27 billion parameter helper it still solved 29, and the cost of the frontier model fell from $2.11 to $0.70 a task, which is 67% less.</p>
+<p>The trade is time. The typical task took 38 minutes, up from 25. For a job running overnight I'd take that deal straight away. For someone sat waiting on an answer, I might not.</p>
+<h2>Test before you swap</h2>
+<p>Before a small model takes over a job, run it on your own examples of that job and compare it with what you use now. Keep a route back to the frontier model for the cases it gets wrong. I've written up <a href="/blog/small-models-for-simple-tasks/">how I run that test</a> separately.</p>
+</div>
+<aside><p>I first shared this on LinkedIn. If you have a view on it, I'd love to hear it there.</p><a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7539754389368901633/" target="_blank" rel="noopener">Open the LinkedIn post</a></aside>
+</article>
+<section class="more"><h2>Read next</h2><div class="cards"><article class="card"><img loading="lazy" src="/img/cover-plaster.webp" alt="Drawing of a plaster"><h3><a href="/blog/small-models-for-simple-tasks/">You don't need a surgeon to apply a plaster</a></h3><p>Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.</p><time datetime="2026-11-17">17 November 2026</time></article><article class="card"><img loading="lazy" src="/img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London"><h3><a href="/blog/ai-summit-london-2026/">Two days at The AI Summit London</a></h3><p>What I took away from The AI Summit London 2026, where I was an AI Future Leader.</p><time datetime="2026-06-15">15 June 2026</time></article><article class="card"><img loading="lazy" src="/img/cover-books.webp" alt="Drawing of books on a shelf"><h3><a href="/blog/machine-learning-books/">The machine learning books I recommend</a></h3><p>Three books I recommend for learning machine learning properly, what each one is good for, and the one that got me into AI.</p><time datetime="2026-05-15">15 May 2026</time></article></div></section>
+</main>
+<footer><div class="wrap">Joshua Boladuro, AI Engineer, United Kingdom. This is my personal site and the views on it are my own.</div></footer>
+</body>
+</html>

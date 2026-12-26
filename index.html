@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://joshuaboladuro.com/img/share.jpg">
 <meta property="og:title" content="Joshua Boladuro, AI Engineer">
 <meta property="og:description" content="My CV, my work on small language models and evals, and the races I run.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Joshua Boladuro","url":"https://joshuaboladuro.com/","image":"https://joshuaboladuro.com/img/jpmorgan.webp","jobTitle":"AI Engineer","worksFor":{"@type":"Organization","name":"JPMorganChase"},"knowsAbout":["Small language models","Open-weight models","LLM evaluation","Agentic AI"],"sameAs":["https://www.linkedin.com/in/joshua-boladuro","https://github.com/joshuaboladuro"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "@id": "https://joshuaboladuro.com/#joshua", "name": "Joshua Boladuro", "url": "https://joshuaboladuro.com/", "image": "https://joshuaboladuro.com/img/jpmorgan.webp", "jobTitle": "AI Engineer", "description": "Joshua Boladuro is an AI Engineer at JPMorganChase in the United Kingdom, specialising in small and open-weight language models, LLM evaluation and AI agents. He is also a Global AI Ambassador at the firm.", "worksFor": {"@type": "Organization", "name": "JPMorganChase"}, "award": "AI Future Leader, The AI Summit London 2026", "knowsAbout": ["Small language models", "Open-weight models", "LLM evaluation", "AI agents", "Data engineering", "Product ownership"], "sameAs": ["https://www.linkedin.com/in/joshua-boladuro", "https://github.com/joshuaboladuro"]}}</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap">
 <style>
@@ -31,11 +31,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 section.wrap{padding-block:clamp(64px,9vw,120px)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="alternate" type="application/rss+xml" title="Joshua Boladuro's blog" href="/feed.xml">
 </head>
 <body>
 
 <style>
-.hero{position:relative;background:#eef1f2 url(img/hero.webp) right 20%/cover no-repeat;color:var(--ink)}
+.hero{position:relative;background:#eef1f2 url(/img/hero.webp) right 20%/cover no-repeat;color:var(--ink)}
 .hero::after{content:"";position:absolute;inset:auto 0 0;height:min(150px,20%);background:linear-gradient(rgb(255 255 255/0),#fff);pointer-events:none}
 .hero .wrap{position:relative;z-index:1;min-height:clamp(620px,57vw,960px);display:flex;flex-direction:column}
 .hero nav{display:flex;gap:4px 26px;flex-wrap:wrap;padding-block:20px;font-weight:650;font-size:16px}
@@ -57,8 +58,8 @@ h1{font-size:clamp(50px,6.2vw,96px)}
 </style>
 <header class="hero">
   <div class="wrap">
-    <nav aria-label="Main"><a href="#work">Work</a><a href="#community">Community</a><a href="#project">Project</a><a href="#races">Races</a><a href="#contact">Contact</a></nav>
-    <figure class="me"><img src="img/hero-phone.webp" width="1300" height="1065" alt="Joshua in a navy suit, smiling and pointing up at the JPMorgan sign"></figure>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="/blog/">Blog</a><a href="#project">Project</a><a href="#races">Races</a><a href="#contact">Contact</a></nav>
+    <figure class="me"><img src="/img/hero-phone.webp" width="1300" height="1065" alt="Joshua in a navy suit, smiling and pointing up at the JPMorgan sign"></figure>
     <div class="say">
       <h1>Joshua Boladuro</h1>
       <p class="lead">I'm an AI Engineer at JPMorganChase. I find where a small language model can do the job of a large one, and run the evals that prove it.</p>
@@ -113,8 +114,8 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 </style>
 <div class="work"><section class="wrap" id="work">
   <h2>Where I've worked</h2>
-  <div class="wk"><div id="jobs"></div>
-  <div class="ph"><figure><img loading="lazy" src="img/first-day.webp" width="792" height="1000" alt="Joshua in a three-piece suit outside a J.P. Morgan office"><figcaption>When I got the offer to join J.P. Morgan</figcaption></figure><figure><img loading="lazy" src="img/dallas.webp" width="435" height="580" alt="Joshua smiling in a black cowboy hat in Texas"><figcaption>In Texas for my global team's offsite in Dallas</figcaption></figure></div></div>
+  <div class="wk"><div id="jobs"><!--jobs--><article class="job"><h3>Artificial Intelligence Engineer</h3><p><span class="when">JPMorganChase</span>, <span class="where">Mar 2026 to now</span></p><ul><li>Research, evaluate and implement small language models, replacing large ones on suitable workloads to cut cost and latency while keeping quality.</li><li>Benchmark and select models, matching each task to the smallest one that meets the quality bar.</li><li>Developed and optimised an AI-powered employee chatbot built around agentic AI.</li><li>Work on LLM evaluation workflows and conversation analytics to improve how people use it.</li><li>Contribute to orchestration and enterprise-scale chatbot infrastructure using Python, APIs and AWS.</li></ul></article><article class="job"><h3>Data Engineer</h3><p><span class="when">JPMorganChase</span>, <span class="where">Oct 2024 to Mar 2026</span></p><ul><li>Built and maintained data pipelines and transformations for AI data products.</li><li>Used Python, Databricks, PySpark, SQL and AWS for efficient ETL workflows.</li><li>Worked with the AI features in Databricks, including Genie and the AI Playground.</li><li>Improved data quality and performance to give modern AI systems a solid base.</li></ul></article><article class="job"><h3>Junior Product Owner</h3><p><span class="when">JPMorganChase</span>, <span class="where">Sep 2023 to Oct 2024</span></p><ul><li>Worked as a Junior Product Owner on a firm-wide AI real estate product.</li><li>Delivered features that made it easier to use across the firm.</li><li>Analysed usage statistics to drive improvements, and presented roadmaps to senior management.</li><li>Joined the global team offsite in Dallas, Texas.</li></ul></article><article class="job"><h3>Financial Analyst</h3><p><span class="when">NHS</span>, <span class="where">Dec 2021 to Aug 2023</span></p><ul><li>Supported NHS finance through management accounting and stakeholder engagement.</li><li>Went straight from school into a full-time role, building commercial discipline and a strong work ethic.</li></ul></article><!--/jobs--></div>
+  <div class="ph"><figure><img loading="lazy" src="/img/first-day.webp" width="792" height="1000" alt="Joshua in a three-piece suit outside a J.P. Morgan office"><figcaption>When I got the offer to join J.P. Morgan</figcaption></figure><figure><img loading="lazy" src="/img/dallas.webp" width="435" height="580" alt="Joshua smiling in a black cowboy hat in Texas"><figcaption>In Texas for my global team's offsite in Dallas</figcaption></figure></div></div>
 </section></div>
 
 <style>
@@ -131,9 +132,9 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 <div class="comm"><section class="wrap" id="community">
   <div class="top"><h2>Out in the AI community</h2><p>I go to AI events, meet the people building this stuff, and bring what I learn back to my colleagues.</p></div>
   <div class="pics">
-    <div><img loading="lazy" src="img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London" style="object-position:50% 8%"><h3>AI Future Leader</h3><p>Chosen as an AI Future Leader at The AI Summit London 2026, with two days of talks and hands-on labs.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7472223864404660226/" target="_blank" rel="noopener">Read my post on the summit</a></div>
-    <div><img loading="lazy" src="img/kiosk.webp" alt="Joshua talking to a colleague at the AI desk" style="object-position:50% 12%"><h3>Global AI Ambassador</h3><p>I've shown the latest AI tools to thousands of colleagues around the world, and helped run an AI desk at J.P. Morgan where people could learn to use AI in their own work.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7447938583060967424/" target="_blank" rel="noopener">Read my post on the AI desk</a></div>
-    <div><img loading="lazy" src="img/demofest.webp" alt="Joshua in front of the stage at DemoFest" style="object-position:50% 40%"><h3>AI events</h3><p>I travel to events like DemoFest and The AI Summit to hear what others are building. If you'll be at one too, come and say hello.</p><a href="#contact">Get in touch</a></div>
+    <div><img loading="lazy" src="/img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London" style="object-position:50% 8%"><h3>AI Future Leader</h3><p>Chosen as an AI Future Leader at The AI Summit London 2026, with two days of talks and hands-on labs.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7472223864404660226/" target="_blank" rel="noopener">Read my post on the summit</a></div>
+    <div><img loading="lazy" src="/img/kiosk.webp" alt="Joshua talking to a colleague at the AI desk" style="object-position:50% 12%"><h3>Global AI Ambassador</h3><p>I've shown the latest AI tools to thousands of colleagues around the world, and helped run an AI desk at J.P. Morgan where people could learn to use AI in their own work.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7447938583060967424/" target="_blank" rel="noopener">Read my post on the AI desk</a></div>
+    <div><img loading="lazy" src="/img/demofest.webp" alt="Joshua in front of the stage at DemoFest" style="object-position:50% 40%"><h3>AI events</h3><p>I travel to events like DemoFest and The AI Summit to hear what others are building. If you'll be at one too, come and say hello.</p><a href="#contact">Get in touch</a></div>
   </div>
 </section></div>
 
@@ -148,9 +149,9 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 </style>
 <section class="wrap" id="certifications">
   <h2>Certifications and education</h2>
-  <ul class="certs" id="certs"></ul>
+  <ul class="certs" id="certs"><!--certs--><li><h3>GitHub Copilot</h3><p>GitHub, December 2026</p></li><li><h3>Azure AI Fundamentals</h3><p>Microsoft, November 2025</p></li><li><h3>Databricks Fundamentals</h3><p>Databricks, October 2025</p></li><li><h3>AWS Certified Cloud Practitioner</h3><p>Amazon Web Services, September 2025</p></li><!--/certs--></ul>
   <h3 class="sub">Education</h3>
-  <div class="two" id="edu"></div>
+  <div class="two" id="edu"><!--edu--><div><h3>University of Exeter</h3><p>Data Science with Software Engineering</p><p><strong>First Class Honours</strong></p><p>Sep 2023 to May 2027</p></div><div><h3>Wilmslow High School</h3><p>A levels in Computer Science, Business Studies and Mathematics</p><p><strong>AAB</strong></p><p>Sep 2019 to Jun 2021</p></div><div><h3>Coleg Cambria</h3><p>Digital Marketing</p><p><strong>Passed</strong></p><p>Sep 2021 to Jun 2022</p></div><!--/edu--></div>
 </section>
 
 <style>
@@ -176,7 +177,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
     <p>Type a message and see its sentiment, emotions, intent and tone, down to the words that drove the score. Then race language models on your own text.</p>
     <div class="go"><a class="btn" href="https://sentiment.joshuaboladuro.com" target="_blank" rel="noopener">Try it</a><a class="btn b" href="https://github.com/joshuaboladuro/sentiment_prompt_analyser" target="_blank" rel="noopener">See the code</a></div>
   </div>
-  <a href="https://sentiment.joshuaboladuro.com" target="_blank" rel="noopener"><img loading="lazy" src="img/message.webp" width="1280" height="860" alt="A message scored 82.4% positive, with a smiling face inside a ring, the words that drove the score and its emotions"></a>
+  <a href="https://sentiment.joshuaboladuro.com" target="_blank" rel="noopener"><img loading="lazy" src="/img/message.webp" width="1280" height="860" alt="A message scored 82.4% positive, with a smiling face inside a ring, the words that drove the score and its emotions"></a>
   </div>
   <h3 class="sub">The AI behind it</h3>
   <dl class="tech">
@@ -189,34 +190,32 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
   </dl>
   <h3 class="sub">How well do language models understand language?</h3>
   <div class="in study">
-    <img loading="lazy" src="img/study.webp" width="1280" height="1424" alt="Twenty models ranked by score out of 64, with the questions they missed shaded under eight language skills">
+    <img loading="lazy" src="/img/study.webp" width="1280" height="1424" alt="Twenty models ranked by score out of 64, with the questions they missed shaded under eight language skills">
     <div>
       <p>The study puts 64 questions on sarcasm, idioms and what is left unsaid to 20 models, 13 of them with open weights.</p>
       <p>Ten got every question right, and four of those have open weights. Sarcasm was the hardest skill: half the models misread &ldquo;Great service as always from the 8:15, only cancelled twice this week.&rdquo;</p>
       <p>It is one run of a small set, so a gap of one or two questions is not a real difference.</p>
-      <img loading="lazy" src="img/lab.webp" width="1280" height="860" alt="Mistral 5 Nano, Qwen4 35B and GPT-6 Luna answering the same question side by side, each with its time, cost and how much of the answer is backed by the text">
+      <img loading="lazy" src="/img/lab.webp" width="1280" height="860" alt="Mistral 5 Nano, Qwen4 35B and GPT-6 Luna answering the same question side by side, each with its time, cost and how much of the answer is backed by the text">
     </div>
   </div>
 </section></div>
 
 <style>
-.write{list-style:none;padding:0;margin-top:36px}
-.write li{border-top:1px solid var(--line);padding-block:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px clamp(24px,5vw,72px)}
-.write h3{font-size:24px}
-.write p{color:var(--soft);max-width:66ch}
-.write details p{color:var(--ink);margin-top:14px}
-.write summary,.write li a{display:inline-block;padding-block:10px;font-weight:650;cursor:pointer;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
-.write details[open]{padding-bottom:10px}
-@media(max-width:760px){.write li{grid-template-columns:minmax(0,1fr)}}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,34px);margin:clamp(28px,3.5vw,44px) 0 34px}
+.card{position:relative}
+.card img{width:100%;aspect-ratio:1.5;object-fit:cover;object-position:50% 25%;border-radius:18px;transition:transform .3s}
+.card:hover img{transform:translateY(-4px)}
+.card h3{margin-top:16px;font-size:22px}
+.card a{text-decoration:none}.card a::after{content:"";position:absolute;inset:0;border-radius:18px}
+.card:hover a{text-decoration:underline}
+.card p{color:var(--soft);margin-top:6px}
+.card time{display:block;color:var(--soft);font-size:15px;margin-top:8px}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="wrap" id="writing">
-  <h2>What I write about</h2>
-  <ul class="write">
-    <li><h3>You don't need a surgeon to apply a plaster</h3><div><p>Why sorting an email shouldn't need the biggest model you can get, and how to test a smaller one on your own data.</p><details><summary>Read the full post</summary><p>I keep thinking about this when I look at how we use AI.</p><p>It’s easy to reach for the biggest model we can get. A hard reasoning problem? Big model. Sorting an email into the right folder? Also the big model.</p><p>That's a surgeon putting on a plaster.</p><p>Big models are brilliant, and for the hard stuff I'd use them every time. But plenty of routine, well-defined jobs can be handled well by smaller models. Think about tagging a support ticket, pulling a date from a clear invoice or drafting a short reply.</p><p>I’ve been testing small models against bigger ones on jobs like these, and the smaller ones have held up really well. If you want to try it yourself, pick a representative batch of support tickets with tags you’ve checked. Give the same tickets to your usual model and a smaller one like Qwen3.5-9B, Granite 4.2 8B or Gemma 4 E4B. Give both models the same categories and instructions. Leave the original tags out of the prompt, then use them to check how often each model gets it right across the different categories.</p><p>Then I’d compare what it costs to get a thousand tickets tagged correctly, including retries and review. A position paper by researchers at NVIDIA and Georgia Tech reports that a model with 7 billion parameters can be 10 to 30 times more efficient to run than one with 70 to 175 billion, looking at latency, energy use and computation. Actual savings depend on the model, hardware and workload.</p><p>So my approach now is simple. Start small where testing shows it meets the quality bar, with checks in place to route harder cases to a stronger model.</p><p>Keep the surgeon for surgery.</p></details><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528509445954285568/" target="_blank" rel="noopener">Open it on LinkedIn</a></div></li>
-    <li><h3>Your smartest model shouldn't be doing all the work</h3><div><p>My preferred agent architecture on one page: a frontier model for the judgement, small models for the legwork.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7539754389368901633/" target="_blank" rel="noopener">Open it on LinkedIn</a></div></li>
-    <li><h3>Open-weight language models in 2026</h3><div><p>A guide to 265 models from 55 publishers, each with its size, its licence and a link to the weights.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7533092953028734976/" target="_blank" rel="noopener">Open it on LinkedIn</a></div></li>
-  </ul>
-  <a class="btn" href="https://www.linkedin.com/in/joshua-boladuro/recent-activity/all/" target="_blank" rel="noopener">See all my posts</a>
+<section class="wrap" id="blog">
+  <h2>From my blog</h2>
+  <div class="cards"><!--latest--><article class="card"><img loading="lazy" src="/img/cover-agents.webp" alt="Drawing of one large model connected to three small ones"><h3><a href="/blog/ai-agents-small-models/">Your smartest model shouldn't be doing all the work</a></h3><p>How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.</p><time datetime="2026-12-18">18 December 2026</time></article><article class="card"><img loading="lazy" src="/img/cover-plaster.webp" alt="Drawing of a plaster"><h3><a href="/blog/small-models-for-simple-tasks/">You don't need a surgeon to apply a plaster</a></h3><p>Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.</p><time datetime="2026-11-17">17 November 2026</time></article><article class="card"><img loading="lazy" src="/img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London"><h3><a href="/blog/ai-summit-london-2026/">Two days at The AI Summit London</a></h3><p>What I took away from The AI Summit London 2026, where I was an AI Future Leader.</p><time datetime="2026-06-15">15 June 2026</time></article><!--/latest--></div>
+  <a class="btn" href="/blog/">Read all my posts</a>
 </section>
 
 <style>
@@ -232,9 +231,9 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
   <h2>Outside work, I run</h2>
   <p class="intro">My first was a 45 km trail marathon on two weeks of training. The last two hours were extremely hard, and I finished with a resilience I didn't know I had.</p>
   <div class="races">
-    <div><img loading="lazy" src="img/dorset-coast.webp" width="762" height="762" alt="Joshua laughing mid-stride on a clifftop path above the sea, wearing race number 408"><h3>Dorset Coast Trail Marathon</h3><p>February 2024. 45 km and 1,738 m of climbing, in the rain, along the cliffs.</p><strong>Finished</strong></div>
-    <div><img loading="lazy" src="img/spartan.webp" width="771" height="771" alt="Joshua and three friends with their Spartan Beast medals"><h3>21k Spartan Beast</h3><p>May 2024. 21 km with 30 obstacles in the way.</p><strong>Finished</strong></div>
-    <div><img loading="lazy" src="img/isle-of-wight.webp" width="740" height="740" alt="Joshua and a friend at the Isle of Wight race, arms folded and wearing race numbers"><h3>Isle of Wight Trail Marathon</h3><p>October 2026. The full 42.2 km.</p><strong>Finished</strong></div>
+    <div><img loading="lazy" src="/img/dorset-coast.webp" width="762" height="762" alt="Joshua laughing mid-stride on a clifftop path above the sea, wearing race number 408"><h3>Dorset Coast Trail Marathon</h3><p>February 2024. 45 km and 1,738 m of climbing, in the rain, along the cliffs.</p><strong>Finished</strong></div>
+    <div><img loading="lazy" src="/img/spartan.webp" width="771" height="771" alt="Joshua and three friends with their Spartan Beast medals"><h3>21k Spartan Beast</h3><p>May 2024. 21 km with 30 obstacles in the way.</p><strong>Finished</strong></div>
+    <div><img loading="lazy" src="/img/isle-of-wight.webp" width="740" height="740" alt="Joshua and a friend at the Isle of Wight race, arms folded and wearing race numbers"><h3>Isle of Wight Trail Marathon</h3><p>October 2026. The full 42.2 km.</p><strong>Finished</strong></div>
   </div>
 </section></div>
 
@@ -260,7 +259,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
       <li><a href="https://github.com/joshuaboladuro" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
   </div>
-  <img loading="lazy" src="img/london.webp" width="860" height="880" alt="Joshua on a boat on the Thames with Canary Wharf behind him">
+  <img loading="lazy" src="/img/london.webp" width="860" height="880" alt="Joshua on a boat on the Thames with Canary Wharf behind him">
 </div></section></div>
 <footer class="foot"><div class="wrap">Joshua Boladuro, United Kingdom. This is my personal site and the views on it are my own.</div></footer>
 
@@ -302,16 +301,16 @@ dialog[open] .f3{animation:unfold .55s .75s cubic-bezier(.3,.8,.4,1) both}
   <div class="bar"><strong>My CV</strong><span><button id="print" hidden>Save as PDF</button> <button class="x" id="close">Close</button></span></div>
   <div class="paper" id="paper">
     <div class="fold f1">
-      <div class="cvh"><div><h2>Joshua Boladuro</h2><p class="t">AI Engineer, JPMorganChase</p><p class="c">United Kingdom<br>joshb971@outlook.com<br>linkedin.com/in/joshua-boladuro<br>github.com/joshuaboladuro</p></div><img src="img/portrait.webp" alt="Portrait of Joshua"></div>
+      <div class="cvh"><div><h2>Joshua Boladuro</h2><p class="t">AI Engineer, JPMorganChase</p><p class="c">United Kingdom<br>joshb971@outlook.com<br>linkedin.com/in/joshua-boladuro<br>github.com/joshuaboladuro</p></div><img src="/img/portrait.webp" alt="Portrait of Joshua"></div>
       <p class="cvp">AI Engineer specialising in small and open-weight language models: evaluating them, configuring them, and replacing large models wherever a smaller one meets the quality bar. Over three years on AI products at JPMorganChase, across product ownership, data engineering and AI engineering, after starting full-time work in NHS finance at 18.</p>
       <h3 style="margin-top:30px">Skills</h3>
       <p class="hint" id="hint" aria-live="polite">Tap a skill to see where I've used it.</p>
       <div class="sk" id="skills"></div>
     </div>
-    <div class="fold f2"><h3>Experience</h3><div id="cvjobs"></div></div>
+    <div class="fold f2"><h3>Experience</h3><div id="cvjobs"><!--cvjobs--><div class="cvj" data-k="Python|AWS|Agentic AI|LLM evaluation|Small language models|Generative AI"><h4>Artificial Intelligence Engineer, JPMorganChase</h4><small>Mar 2026 to now</small><ul><li>Research, evaluate and implement small language models, replacing large ones on suitable workloads to cut cost and latency while keeping quality.</li><li>Benchmark and select models, matching each task to the smallest one that meets the quality bar.</li><li>Developed and optimised an AI-powered employee chatbot built around agentic AI.</li><li>Work on LLM evaluation workflows and conversation analytics to improve how people use it.</li><li>Contribute to orchestration and enterprise-scale chatbot infrastructure using Python, APIs and AWS.</li></ul></div><div class="cvj" data-k="Python|AWS|SQL|PySpark|Databricks|ETL"><h4>Data Engineer, JPMorganChase</h4><small>Oct 2024 to Mar 2026</small><ul><li>Built and maintained data pipelines and transformations for AI data products.</li><li>Used Python, Databricks, PySpark, SQL and AWS for efficient ETL workflows.</li><li>Worked with the AI features in Databricks, including Genie and the AI Playground.</li><li>Improved data quality and performance to give modern AI systems a solid base.</li></ul></div><div class="cvj" data-k="Product ownership|Data analysis"><h4>Junior Product Owner, JPMorganChase</h4><small>Sep 2023 to Oct 2024</small><ul><li>Worked as a Junior Product Owner on a firm-wide AI real estate product.</li><li>Delivered features that made it easier to use across the firm.</li><li>Analysed usage statistics to drive improvements, and presented roadmaps to senior management.</li><li>Joined the global team offsite in Dallas, Texas.</li></ul></div><div class="cvj" data-k="Data analysis"><h4>Financial Analyst, NHS</h4><small>Dec 2021 to Aug 2023</small><ul><li>Supported NHS finance through management accounting and stakeholder engagement.</li><li>Went straight from school into a full-time role, building commercial discipline and a strong work ethic.</li></ul></div><!--/cvjobs--></div></div>
     <div class="fold f3"><h3>Personal project</h3><div class="cvj" data-k="Python|Hugging Face|FastAPI|TypeScript|Next.js|Machine learning|Small language models|LLM evaluation|SQL"><h4>Sentiment Prompt Analyser</h4><small>sentiment.joshuaboladuro.com</small><ul><li>Web app that scores sentiment, emotion, intent and tone with small models running in the browser.</li><li>Study of 20 open and closed language models on 64 questions about sarcasm, idioms and implied meaning.</li><li>Evals for accuracy, calibration and how far each answer is backed by its sources.</li><li>Model lab that compares open and closed language models on the same question, with RAG and memory in Postgres and pgvector.</li><li>Chat agent that calls tools and checks its own rewrites.</li></ul></div>
-      <h3>Education</h3><div id="cvedu"></div>
-      <h3>Certifications</h3><div id="cvcerts"></div>
+      <h3>Education</h3><div id="cvedu"><!--cvedu--><div class="cvj"><h4>University of Exeter</h4><small>Sep 2023 to May 2027</small>Data Science with Software Engineering. First Class Honours.</div><div class="cvj"><h4>Wilmslow High School</h4><small>Sep 2019 to Jun 2021</small>A levels in Computer Science, Business Studies and Mathematics. AAB.</div><div class="cvj"><h4>Coleg Cambria</h4><small>Sep 2021 to Jun 2022</small>Digital Marketing. Passed.</div><!--/cvedu--></div>
+      <h3>Certifications</h3><div id="cvcerts"><!--cvcerts--><div class="cvj"><h4>GitHub Copilot</h4><small>GitHub, December 2026</small></div><div class="cvj"><h4>Azure AI Fundamentals</h4><small>Microsoft, November 2025</small></div><div class="cvj"><h4>Databricks Fundamentals</h4><small>Databricks, October 2025</small></div><div class="cvj"><h4>AWS Certified Cloud Practitioner</h4><small>Amazon Web Services, September 2025</small></div><!--/cvcerts--></div>
       <h3>Outside work</h3><div class="cvj"><ul><li>Finished the 45 km Dorset Coast Trail Marathon, the Isle of Wight Trail Marathon and a 21k Spartan Beast.</li></ul></div>
     </div>
   </div>
@@ -320,20 +319,6 @@ dialog[open] .f3{animation:unfold .55s .75s cubic-bezier(.3,.8,.4,1) both}
 <script>
 {
 const $=i=>document.getElementById(i);
-const jobs=[
- ['Artificial Intelligence Engineer','JPMorganChase','Mar 2026 to now',['Research, evaluate and implement small language models, replacing large ones on suitable workloads to cut cost and latency while keeping quality.','Benchmark and select models, matching each task to the smallest one that meets the quality bar.','Developed and optimised an AI-powered employee chatbot built around agentic AI.','Work on LLM evaluation workflows and conversation analytics to improve how people use it.','Contribute to orchestration and enterprise-scale chatbot infrastructure using Python, APIs and AWS.'],'Python|AWS|Agentic AI|LLM evaluation|Small language models|Generative AI'],
- ['Data Engineer','JPMorganChase','Oct 2024 to Mar 2026',['Built and maintained data pipelines and transformations for AI data products.','Used Python, Databricks, PySpark, SQL and AWS for efficient ETL workflows.','Worked with the AI features in Databricks, including Genie and the AI Playground.','Improved data quality and performance to give modern AI systems a solid base.'],'Python|AWS|SQL|PySpark|Databricks|ETL'],
- ['Junior Product Owner','JPMorganChase','Sep 2023 to Oct 2024',['Worked as a Junior Product Owner on a firm-wide AI real estate product.','Delivered features that made it easier to use across the firm.','Analysed usage statistics to drive improvements, and presented roadmaps to senior management.','Joined the global team offsite in Dallas, Texas.'],'Product ownership|Data analysis'],
- ['Financial Analyst','NHS','Dec 2021 to Aug 2023',['Supported NHS finance through management accounting and stakeholder engagement.','Went straight from school into a full-time role, building commercial discipline and a strong work ethic.'],'Data analysis']];
-const certs=[['GitHub Copilot','GitHub','December 2026'],['Azure AI Fundamentals','Microsoft','November 2025'],['Databricks Fundamentals','Databricks','October 2025'],['AWS Certified Cloud Practitioner','Amazon Web Services','September 2025']];
-const edu=[['University of Exeter','Data Science with Software Engineering','First Class Honours','Sep 2023 to May 2027'],['Wilmslow High School','A levels in Computer Science, Business Studies and Mathematics','AAB','Sep 2019 to Jun 2021'],['Coleg Cambria','Digital Marketing','Passed','Sep 2021 to Jun 2022']];
-const li=a=>a.map(x=>`<li>${x}</li>`).join('');
-$('jobs').innerHTML=jobs.map(j=>`<article class="job"><h3>${j[0]}</h3><p><span class="when">${j[1]}</span>, <span class="where">${j[2]}</span></p><ul>${li(j[3])}</ul></article>`).join('');
-$('certs').innerHTML=certs.map(c=>`<li><h3>${c[0]}</h3><p>${c[1]}, ${c[2]}</p></li>`).join('');
-$('edu').innerHTML=edu.map(e=>`<div><h3>${e[0]}</h3><p>${e[1]}</p><p><strong>${e[2]}</strong></p><p>${e[3]}</p></div>`).join('');
-$('cvjobs').innerHTML=jobs.map(j=>`<div class="cvj" data-k="${j[4]}"><h4>${j[0]}, ${j[1]}</h4><small>${j[2]}</small><ul>${li(j[3])}</ul></div>`).join('');
-$('cvedu').innerHTML=edu.map(e=>`<div class="cvj"><h4>${e[0]}</h4><small>${e[3]}</small>${e[1]}. ${e[2]}.</div>`).join('');
-$('cvcerts').innerHTML=certs.map(c=>`<div class="cvj"><h4>${c[0]}</h4><small>${c[1]}, ${c[2]}</small></div>`).join('');
 $('grid').innerHTML=Array.from({length:28},(_,i)=>`<rect x="${4+i%7*32}" y="${4+(i/7|0)*32}" width="24" height="24" ${[5,12,18,23].includes(i)?'fill="none" stroke="#cfd5d9" stroke-width="3"':'fill="#0a78c2"'}/>`).join('');
 const now=new Date(),mo=(now.getFullYear()-2023)*12+now.getMonth()-8+1,y=mo/12|0,m=mo%12;
 $('span').textContent=y+' years'+(m?` and ${m} month${m>1?'s':''}`:'');

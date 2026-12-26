@@ -1,0 +1,112 @@
+{
+  "jobs": [
+    {
+      "title": "Artificial Intelligence Engineer",
+      "company": "JPMorganChase",
+      "dates": "Mar 2026 to now",
+      "points": [
+        "Research, evaluate and implement small language models, replacing large ones on suitable workloads to cut cost and latency while keeping quality.",
+        "Benchmark and select models, matching each task to the smallest one that meets the quality bar.",
+        "Developed and optimised an AI-powered employee chatbot built around agentic AI.",
+        "Work on LLM evaluation workflows and conversation analytics to improve how people use it.",
+        "Contribute to orchestration and enterprise-scale chatbot infrastructure using Python, APIs and AWS."
+      ],
+      "skills": [
+        "Python",
+        "AWS",
+        "Agentic AI",
+        "LLM evaluation",
+        "Small language models",
+        "Generative AI"
+      ]
+    },
+    {
+      "title": "Data Engineer",
+      "company": "JPMorganChase",
+      "dates": "Oct 2024 to Mar 2026",
+      "points": [
+        "Built and maintained data pipelines and transformations for AI data products.",
+        "Used Python, Databricks, PySpark, SQL and AWS for efficient ETL workflows.",
+        "Worked with the AI features in Databricks, including Genie and the AI Playground.",
+        "Improved data quality and performance to give modern AI systems a solid base."
+      ],
+      "skills": [
+        "Python",
+        "AWS",
+        "SQL",
+        "PySpark",
+        "Databricks",
+        "ETL"
+      ]
+    },
+    {
+      "title": "Junior Product Owner",
+      "company": "JPMorganChase",
+      "dates": "Sep 2023 to Oct 2024",
+      "points": [
+        "Worked as a Junior Product Owner on a firm-wide AI real estate product.",
+        "Delivered features that made it easier to use across the firm.",
+        "Analysed usage statistics to drive improvements, and presented roadmaps to senior management.",
+        "Joined the global team offsite in Dallas, Texas."
+      ],
+      "skills": [
+        "Product ownership",
+        "Data analysis"
+      ]
+    },
+    {
+      "title": "Financial Analyst",
+      "company": "NHS",
+      "dates": "Dec 2021 to Aug 2023",
+      "points": [
+        "Supported NHS finance through management accounting and stakeholder engagement.",
+        "Went straight from school into a full-time role, building commercial discipline and a strong work ethic."
+      ],
+      "skills": [
+        "Data analysis"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "GitHub Copilot",
+      "issuer": "GitHub",
+      "date": "December 2026"
+    },
+    {
+      "name": "Azure AI Fundamentals",
+      "issuer": "Microsoft",
+      "date": "November 2025"
+    },
+    {
+      "name": "Databricks Fundamentals",
+      "issuer": "Databricks",
+      "date": "October 2025"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": "September 2025"
+    }
+  ],
+  "education": [
+    {
+      "place": "University of Exeter",
+      "course": "Data Science with Software Engineering",
+      "result": "First Class Honours",
+      "dates": "Sep 2023 to May 2027"
+    },
+    {
+      "place": "Wilmslow High School",
+      "course": "A levels in Computer Science, Business Studies and Mathematics",
+      "result": "AAB",
+      "dates": "Sep 2019 to Jun 2021"
+    },
+    {
+      "place": "Coleg Cambria",
+      "course": "Digital Marketing",
+      "result": "Passed",
+      "dates": "Sep 2021 to Jun 2022"
+    }
+  ]
+}

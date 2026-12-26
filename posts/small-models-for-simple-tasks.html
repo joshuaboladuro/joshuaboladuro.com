@@ -1,0 +1,36 @@
+title: You don't need a surgeon to apply a plaster
+date: 2026-11-17
+updated: 2026-12-26
+summary: Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.
+image: cover-plaster
+alt: Drawing of a plaster
+linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7528509445954285568/
+topics: Small language models, Open-weight models, LLM evaluation
+---
+<p>I keep thinking about this when I look at how we use AI. It's easy to reach for the biggest model we can get, whether the job is a hard reasoning problem or sorting an email into the right folder. The second one is a surgeon putting on a plaster.</p>
+<p>Big models are brilliant, and for the hard stuff I'd use them every time. But tagging a support ticket or pulling a date from a clear invoice is a different kind of job, and it's worth checking whether you're paying surgeon prices for it.</p>
+<h2>What I found when I tested it</h2>
+<p>For my <a href="https://sentiment.joshuaboladuro.com">Sentiment Prompt Analyser</a> project I put the same 64 questions to 20 models, 13 of them with open weights. The questions cover sarcasm, idioms, negation and what a sentence leaves unsaid. Ten models got every question right, and four of those ten have open weights.</p>
+<p>The scores matched, but the prices didn't. This is what 1,000 answers cost at each model's list price.</p>
+<figure class="chart"><div role="table" aria-label="Score and cost of 1,000 answers for seven models">
+<div role="row"><span role="cell">Qwen4 35B<small>Open weights, 64 out of 64</small></span><i style="--w:1.7%"></i><b role="cell">$0.01</b></div>
+<div role="row"><span role="cell">Gemma 4 26B<small>Open weights, 63 out of 64</small></span><i style="--w:2%"></i><b role="cell">$0.01</b></div>
+<div role="row"><span role="cell">GPT-6 Luna<small>Closed, 64 out of 64</small></span><i style="--w:1.8%"></i><b role="cell">$0.01</b></div>
+<div role="row"><span role="cell">Llama 3.3 70B<small>Open weights, 64 out of 64</small></span><i style="--w:10.4%"></i><b role="cell">$0.08</b></div>
+<div role="row"><span role="cell">Claude Sonnet 5.6<small>Closed, 64 out of 64</small></span><i style="--w:39%"></i><b role="cell">$0.29</b></div>
+<div role="row"><span role="cell">Claude Opus 5.6<small>Closed, 64 out of 64</small></span><i style="--w:65.6%"></i><b role="cell">$0.49</b></div>
+<div role="row"><span role="cell">Gemini 4 Hydrogen<small>Closed, 64 out of 64</small></span><i style="--w:100%"></i><b role="cell">$0.75</b></div>
+</div><figcaption>My study, run on 26 December 2026. The answers were very short, so longer tasks will cost more.</figcaption></figure>
+<p>Qwen4 35B gave the same 64 correct answers as Claude Opus 5.6 for about one fortieth of the price. GPT-6 Luna is closed and was just as cheap, so the choice isn't only about open or closed. Cheap doesn't always mean good enough, though. Ministral 3B was the cheapest model I tried and it missed 15 questions, most often on sarcasm and on working out what a word refers to.</p>
+<p>It's one run of a small set, and with ten models on full marks the questions are too easy to rank the best ones. So I wouldn't choose a model from my table. I'd use it as a reason to run your own test.</p>
+<h2>How to test it on your own work</h2>
+<ol>
+<li>Pick one job that repeats, such as tagging support tickets, and collect around 200 real examples with answers you've checked yourself. Include the messy ones.</li>
+<li>Give the same examples and the same instructions to your usual model and to a smaller one. Keep your answers out of the prompt.</li>
+<li>Look at the results by category as well as overall. A model can score 95% and still get every refund request wrong.</li>
+<li>Work out the cost of a correct answer. Add up the model, the retries and the time someone spends checking, then divide by how many it got right.</li>
+</ol>
+<p>That last step is the one I care about most, because a cheap model that needs a person to fix one answer in five isn't cheap.</p>
+<h2>Where the saving comes from</h2>
+<p>A <a href="https://arxiv.org/abs/2506.02153">position paper by researchers at NVIDIA and Georgia Tech</a> reports that running a 7 billion parameter model can be 10 to 30 times cheaper than running one with 70 to 175 billion, looking at latency, energy and computation. What you save depends on the model, the hardware and the job.</p>
+<p>So my approach is to start small wherever testing shows it meets the quality bar, and to send the harder cases to a stronger model. Keep the surgeon for surgery.</p>

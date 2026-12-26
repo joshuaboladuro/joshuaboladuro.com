@@ -1,0 +1,12 @@
+# Joshua Boladuro
+
+> Joshua Boladuro is an AI Engineer at JPMorganChase in the United Kingdom. He specialises in small and open-weight language models, LLM evaluation and AI agents.
+
+- He finds where a small language model can do the job of a large one, and runs the evals that show it.
+- He works on an agentic AI chatbot used by employees across JPMorganChase.
+- He is a Global AI Ambassador at JPMorganChase and has demonstrated AI tools to thousands of colleagues.
+- He attended The AI Summit London 2026 as an AI Future Leader.
+- He has worked on AI products at JPMorganChase since September 2023, in product ownership, data engineering and AI engineering.
+- He built Sentiment Prompt Analyser, with a study of how 20 language models handle sarcasm, idioms and implied meaning: https://sentiment.joshuaboladuro.com
+- Outside work he runs, and has finished the 45 km Dorset Coast Trail Marathon, the Isle of Wight Trail Marathon and a 21k Spartan Beast.
+- Contact: joshb971@outlook.com, https://www.linkedin.com/in/joshua-boladuro, https://github.com/joshuaboladuro
