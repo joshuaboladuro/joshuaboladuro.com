@@ -15,6 +15,7 @@ The site is plain HTML and CSS with no framework. A short Python script builds t
 | Facts for search engines and AI assistants | `data/about.md`, published as `llms.txt` |
 | Blog posts | `posts/`, one file each, named after its address |
 | Blog styles | `blog/blog.css` |
+| Font, cookie banner | `site/`. The words on the cookies page are in `data/cookies.html` |
 | Photos and covers | `img/`, WebP, 700 to 1500 pixels wide |
 | Build script | `build.py` |
 

@@ -31,7 +31,11 @@ figcaption{font-size:15px;color:var(--soft);margin-top:12px;line-height:1.45}
 .chart i{display:block;height:20px;border-radius:6px;background:linear-gradient(var(--blue),var(--blue)) 0/max(var(--w),4px) 100% no-repeat}
 .chart b{text-align:right;font-variant-numeric:tabular-nums}
 .flow svg{display:block;width:100%;height:auto;font-family:inherit}
-aside{margin-top:52px!important;padding:26px;border-radius:18px;background:#e6f3fc}
+aside{margin-top:56px!important;padding:clamp(20px,3vw,30px);border-radius:18px;background:#e6f3fc}
+aside h2{font-size:26px}
+.li{margin-top:16px}.li p{max-width:38em}
+.li iframe{display:block;width:100%;max-width:560px;height:640px;margin:auto;border:0;border-radius:14px;background:#fff}
+button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 .btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700}
 .btn:hover{text-decoration:underline}
 .more{margin-top:clamp(56px,8vw,96px)}.more>h2{font-size:clamp(28px,3.4vw,40px)}

@@ -54,7 +54,9 @@ def page(title, description, path, main, data, image="share.jpg", kind="website"
 <meta name="description" content="{escape(description)}">
 <meta name="author" content="Joshua Boladuro">
 <link rel="canonical" href="{SITE}{path}">
-<link rel="icon" href="/img/portrait.webp">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/icon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/icon.png">
 <link rel="alternate" type="application/rss+xml" title="Joshua Boladuro's blog" href="/feed.xml">
 <meta property="og:type" content="{kind}">
 <meta property="og:url" content="{SITE}{path}">
@@ -63,14 +65,15 @@ def page(title, description, path, main, data, image="share.jpg", kind="website"
 <meta property="og:image" content="{SITE}/img/{image}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap">
+<link rel="preload" href="/site/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site/site.css">
 <link rel="stylesheet" href="/blog/blog.css">
 </head>
 <body>
 <header><div class="wrap"><a class="name" href="/">Joshua Boladuro</a><nav aria-label="Main"><a href="/blog/">Blog</a><a href="/#cv">CV</a><a href="/#contact">Contact</a></nav></div></header>
 {main}
-<footer><div class="wrap">Joshua Boladuro, AI Engineer, United Kingdom. This is my personal site and the views on it are my own.</div></footer>
+<footer><div class="wrap">Joshua Boladuro, AI Engineer, United Kingdom. This is my personal site and the views on it are my own. <button type="button" class="ckset" data-cookies>Cookie settings</button></div></footer>
+<script src="/site/cookies.js" defer></script>
 </body>
 </html>
 """
@@ -103,7 +106,9 @@ def post_page(post, others):
 <div class="body">
 {post["body"]}
 </div>
-<aside><p>I first shared this on LinkedIn. If you have a view on it, I'd love to hear it there.</p><a class="btn" href="{post["linkedin"]}" target="_blank" rel="noopener">Open the LinkedIn post</a></aside>
+<aside><h2>The original post</h2>
+<div class="li" data-embed="{post["linkedin"].replace("/feed/", "/embed/feed/").rstrip("/")}"><p>This is where my LinkedIn post shows. LinkedIn sets its own cookies when it loads.</p><button type="button" class="btn" data-show-post>Show the post here</button></div>
+<p><a class="btn" href="{post["linkedin"]}" target="_blank" rel="noopener">Open it on LinkedIn</a></p></aside>
 </article>
 <section class="more"><h2>Read next</h2><div class="cards">{"".join(card(o) for o in others)}</div></section>
 </main>"""
@@ -157,6 +162,15 @@ def build_blog(posts):
     (ROOT / "blog" / "index.html").write_text(page("Blog | Joshua Boladuro, AI Engineer", about, "/blog/", main, data))
 
 
+def build_cookies():
+    body = (ROOT / "data" / "cookies.html").read_text().strip()
+    main = f'<main class="wrap"><article class="post"><h1>Cookies</h1><div class="body">\n{body}\n</div></article></main>'
+    data = {"@context": "https://schema.org", "@type": "WebPage", "name": "Cookies", "url": f"{SITE}/cookies/"}
+    (ROOT / "cookies").mkdir(exist_ok=True)
+    (ROOT / "cookies" / "index.html").write_text(
+        page("Cookies | Joshua Boladuro", "How joshuaboladuro.com uses cookies, and how to change your choice.", "/cookies/", main, data))
+
+
 def build_feeds(posts, cv):
     newest = max(p["updated"] for p in posts)
     urls = [("/", newest), ("/blog/", newest)] + [(p["url"], p["updated"]) for p in posts]
@@ -182,5 +196,6 @@ if __name__ == "__main__":
     details = json.loads((ROOT / "data" / "cv.json").read_text())
     build_home(all_posts, details)
     build_blog(all_posts)
+    build_cookies()
     build_feeds(all_posts, details)
     print(f"Built {len(all_posts)} posts")

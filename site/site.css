@@ -1,0 +1,11 @@
+@font-face{font-family:Figtree;src:url(/site/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+.ck{position:fixed;z-index:50;right:16px;bottom:16px;width:min(420px,calc(100% - 32px));padding:20px 22px;border-radius:18px;background:#fff;color:#14274a;box-shadow:0 14px 44px rgb(18 26 48/.28);font-size:16px;line-height:1.5}
+.ck[hidden]{display:none}
+.ck p{margin:0}
+.ck a{color:#075a93}
+.ck div{display:flex;gap:10px;margin-top:16px}
+.ck button{flex:1;min-height:46px;padding:10px 14px;border:0;border-radius:999px;background:#14274a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.ck button:hover{background:#0a78c2}
+.ckset{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+@media(max-width:600px){.ck{padding:14px 16px;font-size:15px;line-height:1.4}.ck div{margin-top:10px}.ck button{min-height:44px;padding:8px}}
+@media print{.ck{display:none}}

@@ -6,14 +6,16 @@
 <title>Joshua Boladuro | AI Engineer at JPMorganChase</title>
 <meta name="description" content="Joshua Boladuro is an AI Engineer at JPMorganChase and a Global AI Ambassador, working on small language models and LLM evals. See his CV, projects, writing and races.">
 <link rel="canonical" href="https://joshuaboladuro.com/">
-<link rel="icon" href="/img/portrait.webp">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/icon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/icon.png">
 <meta property="og:url" content="https://joshuaboladuro.com/">
 <meta property="og:image" content="https://joshuaboladuro.com/img/share.jpg">
 <meta property="og:title" content="Joshua Boladuro, AI Engineer">
 <meta property="og:description" content="My CV, my work on small language models and evals, and the races I run.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "@id": "https://joshuaboladuro.com/#joshua", "name": "Joshua Boladuro", "url": "https://joshuaboladuro.com/", "image": "https://joshuaboladuro.com/img/jpmorgan.webp", "jobTitle": "AI Engineer", "description": "Joshua Boladuro is an AI Engineer at JPMorganChase in the United Kingdom, specialising in small and open-weight language models, LLM evaluation and AI agents. He is also a Global AI Ambassador at the firm.", "worksFor": {"@type": "Organization", "name": "JPMorganChase"}, "award": "AI Future Leader, The AI Summit London 2026", "knowsAbout": ["Small language models", "Open-weight models", "LLM evaluation", "AI agents", "Data engineering", "Product ownership"], "sameAs": ["https://www.linkedin.com/in/joshua-boladuro", "https://github.com/joshuaboladuro"]}}</script>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap">
+<link rel="preload" href="/site/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site/site.css">
 <style>
 :root{color-scheme:light;--chalk:#fff;--mist:#edf0f1;--ink:#121a30;--soft:#535c6e;--sea:#17213d;--bib:#8fd3f7;--flag:#0a78c2;--line:#cfd5d9}
 *{box-sizing:border-box;min-width:0}
@@ -36,7 +38,7 @@ section.wrap{padding-block:clamp(64px,9vw,120px)}
 <body>
 
 <style>
-.hero{position:relative;background:#eef1f2 url(/img/hero.webp) right 20%/cover no-repeat;color:var(--ink)}
+.hero{position:relative;background:#eef1f2 url(/img/hero.webp) right 20%/cover no-repeat;color:#14274a}
 .hero::after{content:"";position:absolute;inset:auto 0 0;height:min(150px,20%);background:linear-gradient(rgb(255 255 255/0),#fff);pointer-events:none}
 .hero .wrap{position:relative;z-index:1;min-height:clamp(620px,57vw,960px);display:flex;flex-direction:column}
 .hero nav{display:flex;gap:4px 26px;flex-wrap:wrap;padding-block:20px;font-weight:650;font-size:16px}
@@ -59,7 +61,7 @@ h1{font-size:clamp(50px,6.2vw,96px)}
 </style>
 <header class="hero">
   <div class="wrap">
-    <nav aria-label="Main"><a href="#work">Work</a><a href="/blog/">Blog</a><a href="#project">Project</a><a href="#races">Races</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="/blog/">Blog</a><a href="#project">Project</a><a href="#contact">Contact</a></nav>
     <figure class="me"><img src="/img/hero-phone.webp" width="1300" height="1065" alt="Joshua in a navy suit, smiling and pointing up at the JPMorgan sign"></figure>
     <div class="say">
       <h1>Joshua Boladuro</h1>
@@ -174,7 +176,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
   <div class="in">
   <div>
     <h2>Sentiment Prompt Analyser</h2>
-    <p>My main project outside work, about language semantics: what words mean, what they leave unsaid, and how much of that small and large models pick up.</p>
+    <p>My main project outside work, and I've been building it since 2025 because I'm really interested in language models. It's about language semantics: what words mean, what they leave unsaid, and how much of that small and large models pick up.</p>
     <p>Type a message and see its sentiment, emotions, intent and tone, down to the words that drove the score. Then race language models on your own text.</p>
     <div class="go"><a class="btn" href="https://sentiment.joshuaboladuro.com" target="_blank" rel="noopener">Try it</a><a class="btn b" href="https://github.com/joshuaboladuro/sentiment_prompt_analyser" target="_blank" rel="noopener">See the code</a></div>
   </div>
@@ -215,7 +217,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 </style>
 <section class="wrap" id="blog">
   <h2>From my blog</h2>
-  <div class="cards"><!--latest--><article class="card"><img loading="lazy" src="/img/cover-agents.webp" alt="Drawing of one large model connected to three small ones"><h3><a href="/blog/ai-agents-small-models/">Your smartest model shouldn't be doing all the work</a></h3><p>How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.</p><time datetime="2026-12-18">18 December 2026</time></article><article class="card"><img loading="lazy" src="/img/surgeon-plaster.webp" alt="A large robot surgeon with six arms and a small robot, each putting a plaster on a teddy bear" style="object-position:50% 66%"><h3><a href="/blog/small-models-for-simple-tasks/">You don't need a surgeon to apply a plaster</a></h3><p>Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.</p><time datetime="2026-11-17">17 November 2026</time></article><article class="card"><img loading="lazy" src="/img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London"><h3><a href="/blog/ai-summit-london-2026/">Two days at The AI Summit London</a></h3><p>What I took away from The AI Summit London 2026, where I was an AI Future Leader.</p><time datetime="2026-06-15">15 June 2026</time></article><!--/latest--></div>
+  <div class="cards"><!--latest--><article class="card"><img loading="lazy" src="/img/cover-agents.webp" alt="Drawing of one large model connected to three small ones"><h3><a href="/blog/ai-agents-small-models/">Your smartest model shouldn't be doing all the work</a></h3><p>How I like to set up AI agents: a frontier model for the judgement, small models for the legwork, and the numbers behind it.</p><time datetime="2026-12-18">18 December 2026</time></article><article class="card"><img loading="lazy" src="/img/surgeon-plaster.webp" alt="A large robot surgeon with six arms and a small robot, each putting a plaster on a teddy bear" style="object-position:50% 66%"><h3><a href="/blog/small-models-for-simple-tasks/">You don't need a surgeon to apply a plaster</a></h3><p>Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.</p><time datetime="2026-11-17">17 November 2026</time></article><article class="card"><img loading="lazy" src="/img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London" style="object-position:50% 22%"><h3><a href="/blog/ai-summit-london-2026/">Two days at The AI Summit London</a></h3><p>What I took away from The AI Summit London 2026, where I was an AI Future Leader.</p><time datetime="2026-06-15">15 June 2026</time></article><!--/latest--></div>
   <a class="btn" href="/blog/">Read all my posts</a>
 </section>
 
@@ -262,7 +264,8 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
   </div>
   <img loading="lazy" src="/img/london.webp" width="860" height="880" alt="Joshua on a boat on the Thames with Canary Wharf behind him">
 </div></section></div>
-<footer class="foot"><div class="wrap">Joshua Boladuro, United Kingdom. This is my personal site and the views on it are my own.</div></footer>
+<footer class="foot"><div class="wrap">Joshua Boladuro, United Kingdom. This is my personal site and the views on it are my own. <button type="button" class="ckset" data-cookies>Cookie settings</button></div></footer>
+<script src="/site/cookies.js" defer></script>
 
 <style>
 dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--sea);color:var(--ink);overflow-y:auto}
