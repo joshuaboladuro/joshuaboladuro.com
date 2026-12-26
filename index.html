@@ -134,20 +134,43 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 .btn{display:inline-block;padding:13px 20px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;border:2px solid var(--ink)}
 .btn.b{background:none;color:var(--ink)}
 .btn:hover{text-decoration:underline}
-.proj img{width:100%;border:2px solid var(--ink)}
-@media(max-width:860px){.proj .in{grid-template-columns:minmax(0,1fr)}}
+.proj img{display:block;width:100%;height:auto;border:2px solid var(--ink)}
+.proj .study{align-items:start;margin-top:26px}.proj .study p:first-child{margin-top:0}.proj .study div img{margin-top:32px}
+.tech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,3.4vw,48px);margin:26px 0 0}
+.tech div{border-top:2px solid var(--ink);padding-top:14px}.tech dt{font-weight:750;font-size:20px}.tech dd{margin:8px 0 0}
+@media(max-width:860px){.proj .in{grid-template-columns:minmax(0,1fr)}.tech{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.tech{grid-template-columns:minmax(0,1fr)}}
 </style>
-<div class="proj"><section class="wrap" id="project"><div class="in">
+<div class="proj"><section class="wrap" id="project">
+  <div class="in">
   <div>
     <h2>Sentiment Prompt Analyser</h2>
-    <p>My own study of how language models read. Type a message and small models in your browser score its sentiment, emotions, intent and tone, word by word.</p>
-    <p>Then add your own text and race open and closed language models on the same question. You see which answers best, how fast, for how much, and how much of it your text backs up.</p>
-    <p>It also holds a study of 15 models on 64 questions about sarcasm, idioms and what is left unsaid. One open model got every question right, along with four closed ones.</p>
-    <p>Built with Next.js, TypeScript, Python, Transformers.js, and Postgres with pgvector running in the browser for retrieval and memory.</p>
+    <p>My main project outside work, about language semantics: what words mean, what they leave unsaid, and how much of that small and large models pick up.</p>
+    <p>Type a message and see its sentiment, emotions, intent and tone, down to the words that drove the score. Then race language models on your own text.</p>
     <div class="go"><a class="btn" href="https://sentiment.joshuaboladuro.com" target="_blank" rel="noopener">Try it</a><a class="btn b" href="https://github.com/joshuaboladuro/sentiment_prompt_analyser" target="_blank" rel="noopener">See the code</a></div>
   </div>
-  <img loading="lazy" src="img/lab.webp" width="1040" height="740" alt="Three language models answering the same question side by side, each with its time, cost and how much of the answer is backed by the text">
-</div></section></div>
+  <a href="https://sentiment.joshuaboladuro.com" target="_blank" rel="noopener"><img loading="lazy" src="img/message.webp" width="1280" height="860" alt="A message scored 82.4% positive, with a smiling face inside a ring, the words that drove the score and its emotions"></a>
+  </div>
+  <h3 class="sub">The AI behind it</h3>
+  <dl class="tech">
+    <div><dt>Small models in the browser</dt><dd>A MiniLM fine tuned for sentiment, with emotion and zero shot models beside it. They run on your device through ONNX and WebAssembly.</dd></div>
+    <div><dt>Open and closed models</dt><dd>Eight open weight models and three closed ones answer side by side, with the time and cost of each.</dd></div>
+    <div><dt>RAG</dt><dd>Your text becomes embeddings in Postgres with pgvector. Models answer from the closest passages and cite them.</dd></div>
+    <div><dt>Memory</dt><dd>Answers you keep are stored by meaning, so a similar question later starts from them.</dd></div>
+    <div><dt>Tool calling agent</dt><dd>The chat plans which tools to run, reads the results and tries a rewrite again if it scores worse.</dd></div>
+    <div><dt>Evals</dt><dd>Accuracy and calibration on 12,284 public tweets, topics on 12,952 support requests, and checks on every answer for sentences your text does not back up.</dd></div>
+  </dl>
+  <h3 class="sub">How well do language models understand language?</h3>
+  <div class="in study">
+    <img loading="lazy" src="img/study.webp" width="1280" height="1424" alt="Twenty models ranked by score out of 64, with the questions they missed shaded under eight language skills">
+    <div>
+      <p>The study puts 64 questions on sarcasm, idioms and what is left unsaid to 20 models, 13 of them with open weights.</p>
+      <p>Ten got every question right, and four of those have open weights. Sarcasm was the hardest skill: half the models misread &ldquo;Great service as always from the 8:15, only cancelled twice this week.&rdquo;</p>
+      <p>It is one run of a small set, so a gap of one or two questions is not a real difference.</p>
+      <img loading="lazy" src="img/lab.webp" width="1280" height="860" alt="Mistral 5 Nano, Qwen4 35B and GPT-6 Luna answering the same question side by side, each with its time, cost and how much of the answer is backed by the text">
+    </div>
+  </div>
+</section></div>
 
 <style>
 .race{background:var(--sea);color:#fff}
@@ -263,7 +286,7 @@ dialog[open] .f3{animation:unfold .55s .75s cubic-bezier(.3,.8,.4,1) both}
       <div class="sk" id="skills"></div>
     </div>
     <div class="fold f2"><h3>Experience</h3><div id="cvjobs"></div></div>
-    <div class="fold f3"><h3>Project</h3><div class="cvj" data-k="Python|Hugging Face|FastAPI|TypeScript|Next.js|Machine learning|Small language models|LLM evaluation|SQL"><h4>Sentiment Prompt Analyser</h4><small>sentiment.joshuaboladuro.com</small><ul><li>Web app that scores sentiment, emotion, intent and tone with small models running in the browser.</li><li>Study of 15 open and closed language models on 64 questions about sarcasm, idioms and implied meaning.</li><li>Model lab that compares open and closed language models on the same question, with retrieval and memory in Postgres and pgvector.</li></ul></div>
+    <div class="fold f3"><h3>Personal project</h3><div class="cvj" data-k="Python|Hugging Face|FastAPI|TypeScript|Next.js|Machine learning|Small language models|LLM evaluation|SQL"><h4>Sentiment Prompt Analyser</h4><small>sentiment.joshuaboladuro.com</small><ul><li>Web app that scores sentiment, emotion, intent and tone with small models running in the browser.</li><li>Study of 20 open and closed language models on 64 questions about sarcasm, idioms and implied meaning.</li><li>Evals for accuracy, calibration and how far each answer is backed by its sources.</li><li>Model lab that compares open and closed language models on the same question, with RAG and memory in Postgres and pgvector.</li><li>Chat agent that calls tools and checks its own rewrites.</li></ul></div>
       <h3>Education</h3><div id="cvedu"></div>
       <h3>Certifications</h3><div id="cvcerts"></div>
       <h3>Outside work</h3><div class="cvj"><ul><li>Trail and road marathons, including a 45 km Dorset coast trail race and the Isle of Wight Marathon. Finished a Spartan Beast.</li></ul></div>
