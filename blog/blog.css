@@ -8,7 +8,8 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1.5px}
 img{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--blue);outline-offset:4px}
 .wrap{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;font-weight:650}
+header{position:sticky;top:0;z-index:20;background:#dff0fb;transition:background-color .2s,box-shadow .2s}.scrolled header{background:#fff;box-shadow:0 1px 14px rgb(18 26 48/.12)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:10px;font-weight:650}
 header a{text-decoration:none;padding-block:10px}header a:hover{text-decoration:underline}
 .name{font-size:19px;font-weight:700}
 nav{display:flex;gap:clamp(16px,3vw,28px);font-size:16px}

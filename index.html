@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#cdd3d1">
 <title>Joshua Boladuro | AI Engineer at JPMorganChase</title>
 <meta name="description" content="Joshua Boladuro is an AI Engineer at JPMorganChase and a Global AI Ambassador, working on small language models and LLM evals. See his CV, projects, writing and races.">
 <link rel="canonical" href="https://joshuaboladuro.com/">
@@ -41,10 +42,11 @@ section.wrap{padding-block:clamp(64px,9vw,120px)}
 .hero{position:relative;background:#eef1f2 url(/img/hero.webp) right 20%/cover no-repeat;color:#14274a}
 .hero::after{content:"";position:absolute;inset:auto 0 0;height:min(150px,20%);background:linear-gradient(rgb(255 255 255/0),#fff);pointer-events:none}
 .hero .wrap{position:relative;z-index:1;min-height:clamp(620px,57vw,960px);display:flex;flex-direction:column}
-.hero nav{display:flex;gap:4px 26px;flex-wrap:wrap;padding-block:20px;font-weight:650;font-size:16px}
-.hero nav a{text-decoration:none;padding-block:10px}
-.hero nav a:hover{text-decoration:underline}
-.hero .say{margin-block:auto;width:34%;padding-bottom:56px}
+.menu{position:fixed;z-index:20;inset:0 0 auto;display:flex;gap:26px;padding:14px clamp(24px,2.6vw,64px);font-weight:650;font-size:16px;color:#14274a;transition:background-color .2s,box-shadow .2s}
+.menu a{text-decoration:none;padding-block:10px}
+.menu a:hover{text-decoration:underline}
+.scrolled .menu{background:#fff;box-shadow:0 1px 14px rgb(18 26 48/.12)}
+.hero .say{margin-block:auto;width:34%;padding-block:72px 56px}
 @media(min-width:1081px){.hero .wrap{max-width:none;padding-inline:clamp(24px,2.6vw,64px)}.hero .say{width:33%;max-width:560px}}
 h1{font-size:clamp(50px,6.2vw,96px)}
 .hero .lead{font-size:clamp(18px,1.55vw,22px);line-height:1.45;margin-top:20px;font-weight:500}
@@ -57,11 +59,11 @@ h1{font-size:clamp(50px,6.2vw,96px)}
 .sheet b{display:block;font-size:30px;line-height:1.2}
 .sheet i{font-style:normal;color:var(--soft);font-size:16px}
 .sheet em{border-radius:999px;font-style:normal;font-weight:700;background:var(--flag);color:#fff;padding:12px 20px;font-size:18px;white-space:nowrap}
-@media(max-width:1080px){.hero{background:#fff}.hero::after{display:none}.hero .wrap{min-height:0}.hero nav{position:absolute;inset:0 0 auto;padding:8px clamp(18px,4vw,48px);z-index:1;gap:0 14px;font-size:15px;flex-wrap:nowrap;justify-content:space-between}.hero .me{display:block;position:relative;margin-inline:calc(-1*clamp(18px,4vw,48px))}.hero .me::after{content:"";position:absolute;inset:auto 0 0;height:26%;background:linear-gradient(rgb(255 255 255/0),#fff)}.hero .me img{width:100%;max-height:74vh;object-fit:cover;object-position:50% 20%}.hero .say{width:auto;margin:-14px 0 0;padding-block:0 28px;position:relative}.hero .lead{font-weight:400;max-width:34em}}
+@media(max-width:1080px){.hero{background:#fff}.hero::after{display:none}.hero .wrap{min-height:0}.menu{padding:6px clamp(18px,4vw,48px);gap:14px;justify-content:space-between}body{background:#cdd3d1}body>section{background:#fff}.hero .me{display:block;position:relative;margin-inline:calc(-1*clamp(18px,4vw,48px))}.hero .me::after{content:"";position:absolute;inset:auto 0 0;height:26%;background:linear-gradient(rgb(255 255 255/0),#fff)}.hero .me img{width:100%;max-height:74vh;object-fit:cover;object-position:50% 20%}.hero .say{width:auto;margin:-14px 0 0;padding-block:0 28px;position:relative}.hero .lead{font-weight:400;max-width:34em}}
 </style>
+<nav class="menu" aria-label="Main"><a href="#work">Work</a><a href="/blog/">Blog</a><a href="#project">Project</a><a href="#contact">Contact</a></nav>
 <header class="hero">
   <div class="wrap">
-    <nav aria-label="Main"><a href="#work">Work</a><a href="/blog/">Blog</a><a href="#project">Project</a><a href="#contact">Contact</a></nav>
     <figure class="me"><img src="/img/hero-phone.webp" width="1300" height="1065" alt="Joshua in a navy suit, smiling and pointing up at the JPMorgan sign"></figure>
     <div class="say">
       <h1>Joshua Boladuro</h1>
@@ -104,7 +106,7 @@ h1{font-size:clamp(50px,6.2vw,96px)}
 .work{background:linear-gradient(#fff,var(--mist) 22%,var(--mist) 78%,#fff)}
 .wk{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,.75fr);gap:36px clamp(28px,5vw,72px);align-items:start;margin-top:40px}
 .wk figure+figure{margin-top:32px}
-.wk figure img{width:100%;border-radius:18px;aspect-ratio:.72;object-fit:cover;object-position:50% 100%}
+.wk figure img{width:100%;border-radius:18px;aspect-ratio:.72;object-fit:cover;object-position:50% 60%}
 .job{padding-block:26px 30px;border-top:1px solid var(--line)}
 .job .when{font-weight:600}
 .job .where{color:var(--soft)}
@@ -112,13 +114,14 @@ h1{font-size:clamp(50px,6.2vw,96px)}
 .job ul{padding-left:1.1em;margin-top:10px;max-width:66ch}
 .job li+li{margin-top:6px}
 .job li::marker{color:var(--flag)}
+.pic{display:block;border-radius:18px;overflow:hidden}.pic img{display:block;transition:transform .3s}.pic:hover img{transform:scale(1.03)}@media(prefers-reduced-motion:reduce){.pic img{transition:none}.pic:hover img{transform:none}}
 figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 @media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr)}.wk .ph{order:-1;display:grid;grid-template-columns:1fr 1fr;gap:14px}.wk figure+figure{margin:0}.wk figure img{aspect-ratio:.8}}
 </style>
 <div class="work"><section class="wrap" id="work">
   <h2>Where I've worked</h2>
   <div class="wk"><div id="jobs"><!--jobs--><article class="job"><h3>Artificial Intelligence Engineer</h3><p><span class="when">JPMorganChase</span>, <span class="where">Mar 2026 to now</span></p><ul><li>Research, evaluate and implement small language models, replacing large ones on suitable workloads to cut cost and latency while keeping quality.</li><li>Benchmark and select models, matching each task to the smallest one that meets the quality bar.</li><li>Developed and optimised an AI-powered employee chatbot built around agentic AI.</li><li>Work on LLM evaluation workflows and conversation analytics to improve how people use it.</li><li>Contribute to orchestration and enterprise-scale chatbot infrastructure using Python, APIs and AWS.</li></ul></article><article class="job"><h3>Data Engineer</h3><p><span class="when">JPMorganChase</span>, <span class="where">Oct 2024 to Mar 2026</span></p><ul><li>Built and maintained data pipelines and transformations for AI data products.</li><li>Used Python, Databricks, PySpark, SQL and AWS for efficient ETL workflows.</li><li>Worked with the AI features in Databricks, including Genie and the AI Playground.</li><li>Improved data quality and performance to give modern AI systems a solid base.</li></ul></article><article class="job"><h3>Junior Product Owner</h3><p><span class="when">JPMorganChase</span>, <span class="where">Sep 2023 to Oct 2024</span></p><ul><li>Worked as a Junior Product Owner on a firm-wide AI real estate product.</li><li>Delivered features that made it easier to use across the firm.</li><li>Analysed usage statistics to drive improvements, and presented roadmaps to senior management.</li><li>Joined the global team offsite in Dallas, Texas.</li></ul></article><article class="job"><h3>Financial Analyst</h3><p><span class="when">NHS</span>, <span class="where">Dec 2021 to Aug 2023</span></p><ul><li>Supported NHS finance through management accounting and stakeholder engagement.</li><li>Went straight from school into a full-time role, building commercial discipline and a strong work ethic.</li></ul></article><!--/jobs--></div>
-  <div class="ph"><figure><img loading="lazy" src="/img/first-day.webp" width="792" height="1000" alt="Joshua in a three-piece suit outside a J.P. Morgan office"><figcaption>When I got the offer to join J.P. Morgan</figcaption></figure><figure><img loading="lazy" src="/img/dallas.webp" width="435" height="580" alt="Joshua smiling in a black cowboy hat in Texas"><figcaption>In Texas for my global team's offsite in Dallas</figcaption></figure></div></div>
+  <div class="ph"><figure><a class="pic" href="/blog/joining-jp-morgan/"><img loading="lazy" src="/img/first-day.webp" width="792" height="1000" alt="Joshua in a three-piece suit outside a J.P. Morgan office"></a><figcaption>When I got the offer to join J.P. Morgan. <a href="/blog/joining-jp-morgan/">Read the story</a></figcaption></figure><figure><a class="pic" href="/blog/business-trip-to-texas/"><img loading="lazy" src="/img/dallas-full.webp" width="918" height="1163" alt="Joshua smiling in a black cowboy hat in Texas"></a><figcaption>In Texas for my global team's offsite in Dallas. <a href="/blog/business-trip-to-texas/">Read about the trip</a></figcaption></figure></div></div>
 </section></div>
 
 <style>
@@ -129,15 +132,15 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 .pics img{width:100%;border-radius:18px;aspect-ratio:.82;object-fit:cover}
 .pics h3{margin-top:18px}
 .pics p{color:var(--soft);margin-top:6px}
-.pics a{display:inline-block;padding-block:8px;font-weight:650}
+.pics a:not(.pic){display:inline-block;padding-block:8px;font-weight:650}
 @media(max-width:760px){.comm .top,.pics{grid-template-columns:minmax(0,1fr)}.pics{gap:36px}.pics img{aspect-ratio:1}}
 </style>
 <div class="comm"><section class="wrap" id="community">
   <div class="top"><h2>Out in the AI community</h2><p>I go to AI events, meet the people building this stuff, and bring what I learn back to my colleagues.</p></div>
   <div class="pics">
-    <div><img loading="lazy" src="/img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London" style="object-position:50% 8%"><h3>AI Future Leader</h3><p>Chosen as an AI Future Leader at The AI Summit London 2026, with two days of talks and hands-on labs.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7472223864404660226/" target="_blank" rel="noopener">Read my post on the summit</a></div>
-    <div><img loading="lazy" src="/img/kiosk.webp" alt="Joshua talking to a colleague at the AI desk" style="object-position:50% 12%"><h3>Global AI Ambassador</h3><p>I've shown the latest AI tools to thousands of colleagues around the world, and helped run an AI desk at J.P. Morgan where people could learn to use AI in their own work.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7447938583060967424/" target="_blank" rel="noopener">Read my post on the AI desk</a></div>
-    <div><img loading="lazy" src="/img/demofest.webp" alt="Joshua in front of the stage at DemoFest" style="object-position:50% 40%"><h3>AI events</h3><p>I travel to events like DemoFest and The AI Summit to hear what others are building. If you'll be at one too, come and say hello.</p><a href="#contact">Get in touch</a></div>
+    <div><a class="pic" href="/blog/ai-summit-london-2026/"><img loading="lazy" src="/img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London" style="object-position:50% 8%"></a><h3>AI Future Leader</h3><p>Chosen as an AI Future Leader at The AI Summit London 2026, with two days of talks and hands-on labs.</p><a href="/blog/ai-summit-london-2026/">Read my post on the summit</a></div>
+    <div><a class="pic" href="/blog/global-ai-ambassador/"><img loading="lazy" src="/img/kiosk.webp" alt="Joshua talking to a colleague at the AI desk" style="object-position:50% 12%"></a><h3>Global AI Ambassador</h3><p>I've shown the latest AI tools to thousands of colleagues around the world, and helped run an AI desk at J.P. Morgan where people could learn to use AI in their own work.</p><a href="/blog/global-ai-ambassador/">Read about being an ambassador</a><br><a href="/blog/ai-desk-at-jp-morgan/">Read my post on the AI desk</a></div>
+    <div><img loading="lazy" src="/img/demofest.webp" alt="Joshua in front of the stage at DemoFest" style="object-position:50% 40%"><h3>AI sales event</h3><p>DemoFest was all about how to sell an AI product, with solution engineers and tech sales reps. I found the solution engineering side really interesting. If you'll be at an AI event too, come and say hello.</p><a href="#contact">Get in touch</a></div>
   </div>
 </section></div>
 
@@ -234,7 +237,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
   <h2>Outside work, I run</h2>
   <p class="intro">My first was a 45 km trail marathon on two weeks of training. The last two hours were extremely hard, and I finished with a resilience I didn't know I had.</p>
   <div class="races">
-    <div><img loading="lazy" src="/img/dorset-coast.webp" width="762" height="762" alt="Joshua laughing mid-stride on a clifftop path above the sea, wearing race number 408"><h3>Dorset Coast Trail Marathon</h3><p>February 2024. 45 km and 1,738 m of climbing, in the rain, along the cliffs.</p><strong>Finished</strong></div>
+    <div><a class="pic" href="/blog/45km-trail-marathon/"><img loading="lazy" src="/img/dorset-coast.webp" width="762" height="762" alt="Joshua laughing mid-stride on a clifftop path above the sea, wearing race number 408"></a><h3>Dorset Coast Trail Marathon</h3><p>February 2024. 45 km and 1,738 m of climbing, in the rain, along the cliffs. <a href="/blog/45km-trail-marathon/">Read about it</a></p><strong>Finished</strong></div>
     <div><img loading="lazy" src="/img/spartan.webp" width="771" height="771" alt="Joshua and three friends with their Spartan Beast medals"><h3>21k Spartan Beast</h3><p>May 2024. 21 km with 30 obstacles in the way.</p><strong>Finished</strong></div>
     <div><img loading="lazy" src="/img/isle-of-wight.webp" width="740" height="740" alt="Joshua and a friend at the Isle of Wight race, arms folded and wearing race numbers"><h3>Isle of Wight Trail Marathon</h3><p>October 2026. The full 42.2 km.</p><strong>Finished</strong></div>
   </div>
@@ -266,6 +269,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 </div></section></div>
 <footer class="foot"><div class="wrap">Joshua Boladuro, United Kingdom. This is my personal site and the views on it are my own. <button type="button" class="ckset" data-cookies>Cookie settings</button></div></footer>
 <script src="/site/cookies.js" defer></script>
+<script src="/site/menu.js" defer></script>
 
 <style>
 dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--sea);color:var(--ink);overflow-y:auto}
@@ -299,7 +303,7 @@ dialog[open] .f3{animation:unfold .55s .75s cubic-bezier(.3,.8,.4,1) both}
 .sk button[aria-pressed=true]{background:var(--ink);color:#fff}
 .hint{font-size:16px;color:var(--soft);margin-bottom:12px;min-height:1.6em}
 @media(max-width:480px){.cvh{grid-template-columns:minmax(0,1fr) 84px;align-items:start}.cvh img{width:84px;height:84px}}
-@media print{@page{margin:12mm}body>*:not(dialog){display:none!important}dialog{position:static;height:auto;overflow:visible;background:#fff}.bar,.hint{display:none}.paper{margin:0;padding:0;max-width:none}.fold{padding:0 0 10px;border:0!important;animation:none!important}body{font-size:12px}.cvj{break-inside:avoid;padding-block:5px;opacity:1!important;background:none!important}.cvj ul,.cvj small,.sk button,.cvh .c{font-size:11.5px}.sk button{min-height:0;padding:2px 8px;background:none!important;color:#000!important;border:1px solid #bbb}.fold h3{font-size:16px;margin-bottom:4px;break-after:avoid}.fold h3:not(:first-child){margin-top:12px}.cvh h2{font-size:28px}.cvh img{width:84px;height:84px}.cvp{margin-top:10px;max-width:none}}
+@media print{.menu{display:none}@page{margin:12mm}body>*:not(dialog){display:none!important}dialog{position:static;height:auto;overflow:visible;background:#fff}.bar,.hint{display:none}.paper{margin:0;padding:0;max-width:none}.fold{padding:0 0 10px;border:0!important;animation:none!important}body{font-size:12px}.cvj{break-inside:avoid;padding-block:5px;opacity:1!important;background:none!important}.cvj ul,.cvj small,.sk button,.cvh .c{font-size:11.5px}.sk button{min-height:0;padding:2px 8px;background:none!important;color:#000!important;border:1px solid #bbb}.fold h3{font-size:16px;margin-bottom:4px;break-after:avoid}.fold h3:not(:first-child){margin-top:12px}.cvh h2{font-size:28px}.cvh img{width:84px;height:84px}.cvp{margin-top:10px;max-width:none}}
 </style>
 <dialog id="cv" aria-label="Joshua Boladuro's CV">
   <div class="bar"><strong>My CV</strong><span><button id="print" hidden>Save as PDF</button> <button class="x" id="close">Close</button></span></div>

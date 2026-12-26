@@ -50,6 +50,7 @@ def page(title, description, path, main, data, image="share.jpg", kind="website"
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#dff0fb">
 <title>{escape(title, False)}</title>
 <meta name="description" content="{escape(description)}">
 <meta name="author" content="Joshua Boladuro">
@@ -74,6 +75,7 @@ def page(title, description, path, main, data, image="share.jpg", kind="website"
 {main}
 <footer><div class="wrap">Joshua Boladuro, AI Engineer, United Kingdom. This is my personal site and the views on it are my own. <button type="button" class="ckset" data-cookies>Cookie settings</button></div></footer>
 <script src="/site/cookies.js" defer></script>
+<script src="/site/menu.js" defer></script>
 </body>
 </html>
 """

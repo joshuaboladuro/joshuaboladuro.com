@@ -35,6 +35,6 @@
 - [My move into AI engineering](https://joshuaboladuro.com/blog/moving-into-ai-engineering/): Product ownership, data engineering and now AI engineering: three roles on AI products at JPMorganChase.
 - [Becoming an AI Ambassador at JPMorganChase](https://joshuaboladuro.com/blog/global-ai-ambassador/): I was selected as an AI Ambassador at JPMorganChase, presenting new AI tools and showing how they fit into real work.
 - [From product to data engineering](https://joshuaboladuro.com/blog/moving-into-data-engineering/): Why I moved from product ownership into data engineering at JPMorganChase, and what I took with me.
-- [My business trip to Texas with J.P. Morgan](https://joshuaboladuro.com/blog/business-trip-to-texas/): I travelled to Texas for my global team's offsite in Dallas. These are my highlights from my first months at the firm.
 - [45 km on two weeks of training](https://joshuaboladuro.com/blog/45km-trail-marathon/): I finished the 45 km Dorset Coast Trail Marathon on two weeks of training. This is what I learnt.
+- [My business trip to Texas with J.P. Morgan](https://joshuaboladuro.com/blog/business-trip-to-texas/): I travelled to Texas for my global team's offsite in Dallas. These are my highlights from my first months at the firm.
 - [My offer to join J.P. Morgan](https://joshuaboladuro.com/blog/joining-jp-morgan/): How I went from working in NHS finance to an offer from J.P. Morgan in technology.
