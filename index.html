@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joshua Boladuro</title>
+<meta name="description" content="Joshua Boladuro is an AI Engineer at JPMorganChase working on small and open-weight language models. See his CV, projects and races.">
+<link rel="canonical" href="https://joshuaboladuro.com/">
+<link rel="icon" href="/img/portrait.webp">
+<meta property="og:url" content="https://joshuaboladuro.com/">
+<meta property="og:image" content="https://joshuaboladuro.com/img/share.jpg">
+<meta property="og:title" content="Joshua Boladuro, AI Engineer">
+<meta property="og:description" content="My CV, my work with small language models, and the races I run.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{color-scheme:light;--chalk:#fff;--mist:#e6f0f3;--ink:#0b2833;--soft:#48626c;--sea:#0f4c61;--bib:#7fd0f5;--flag:#ff5a1f;--line:#c5d7dd}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--chalk);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+h1,h2{font-stretch:118%;font-weight:750;letter-spacing:-.022em;line-height:1.03;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px)}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1.5px}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--flag);outline-offset:4px}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+section.wrap{padding-block:clamp(64px,9vw,120px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sea);color:#fff;position:relative}
+.hero nav{display:flex;gap:4px 26px;flex-wrap:wrap;padding-block:20px;font-weight:600;font-size:16px}
+.hero nav a{text-decoration:none;padding-block:10px}
+.hero nav a:hover{text-decoration:underline}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(24px,5vw,72px);align-items:end}
+.hero .say{padding-block:clamp(16px,4vw,52px) clamp(40px,6vw,76px)}
+h1{font-size:clamp(44px,6.7vw,88px)}
+.hero .lead{font-size:clamp(18px,1.7vw,22px);line-height:1.45;max-width:31em;margin-top:20px;color:#dcedf3}
+.hero .me{align-self:end}
+.hero .me img{width:100%;aspect-ratio:971/955;object-fit:cover}
+.sheet{display:block;width:min(100%,460px);margin-top:36px;padding:0;border:0;background:none;text-align:left;color:var(--ink);transform:rotate(-1.6deg);transition:transform .25s;filter:drop-shadow(0 16px 18px rgb(3 24 32/.38))}
+.sheet:hover{transform:rotate(0) translateY(-4px)}
+.sheet>span{display:block;background:#fff;padding:22px 24px 20px}
+.sheet .top{border-bottom:1px solid #d6dfe2;background:linear-gradient(#fff 70%,#eef3f4)}
+.sheet .low{background:linear-gradient(#e9eff1,#fff 34%);display:flex;justify-content:space-between;align-items:center;gap:12px;clip-path:polygon(0 0,100% 0,100% 100%,2% 97%)}
+.sheet b{display:block;font-size:22px;font-stretch:112%;line-height:1.2}
+.sheet i{font-style:normal;color:var(--soft);font-size:16px}
+.sheet em{font-style:normal;font-weight:700;background:var(--flag);color:#1c0800;padding:12px 20px;font-size:18px}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .say{padding-block:12px 40px}.hero .me{margin-inline:calc(-1*clamp(18px,4vw,48px))}.hero nav{gap:0 15px;font-size:15px;flex-wrap:nowrap;justify-content:space-between}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#certifications">Certifications</a><a href="#project">Project</a><a href="#races">Races</a><a href="#contact">Contact</a></nav>
+    <div class="in">
+      <div class="say">
+        <h1>Joshua Boladuro</h1>
+        <p class="lead">I'm an AI Engineer at JPMorganChase. I find out where a small language model can do the job of a large one, for a fraction of the cost.</p>
+        <button class="sheet" id="open" aria-haspopup="dialog">
+          <span class="top"><b>Curriculum vitae</b><i>Joshua Boladuro, AI Engineer</i></span>
+          <span class="low"><i>Tap to unfold it</i><em>See my CV</em></span>
+        </button>
+      </div>
+      <figure class="me"><img src="img/jpmorgan.webp" width="971" height="955" alt="Joshua in a navy suit, pointing at the JPMorgan sign on an office wall"></figure>
+    </div>
+  </div>
+</header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:28px clamp(28px,6vw,96px)}
+.about p+p{margin-top:18px}
+.about .big{font-size:clamp(20px,2vw,25px);line-height:1.42;font-weight:500}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap about" id="about">
+  <h2>Into AI since before the hype</h2>
+  <div>
+    <p class="big">In 2021 I read Machines That Think, a New Scientist book on where AI was heading. It turned a curiosity from studying Computer Science and Maths into a proper direction.</p>
+    <p>I've now spent over three years at JPMorganChase, across product ownership, data engineering and AI engineering. Today I work on an agentic chatbot used by employees across the firm: LLM evaluation, conversation analytics, orchestration and the infrastructure that lets people get real tasks done in plain language.</p>
+    <p>My real passion is small and open-weight models. Most of what we ask AI to do day to day doesn't need the biggest model available, and getting the same result with less cost, latency and compute is the problem I find most exciting.</p>
+  </div>
+</section>
+
+<style>
+.work{background:var(--mist)}
+.job{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:8px clamp(24px,5vw,72px);padding-block:30px;border-top:2px solid var(--ink)}
+.job:first-of-type{margin-top:44px}
+.job .when{font-weight:600}
+.job .where{color:var(--soft)}
+.job ul{padding-left:1.1em;margin-top:10px;max-width:66ch}
+.job li+li{margin-top:6px}
+.job li::marker{color:var(--flag)}
+.shots{display:grid;grid-template-columns:.79fr 1fr .86fr;gap:14px;margin-top:36px}
+.shots img{width:100%;height:clamp(220px,38vw,470px);object-fit:cover}
+figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:repeat(3,78%);overflow-x:auto;scroll-snap-type:x mandatory;margin-right:calc(-1*clamp(18px,4vw,48px))}.shots figure{scroll-snap-align:start}.shots img{height:330px}}
+</style>
+<div class="work"><section class="wrap" id="work">
+  <h2>Where I've worked</h2>
+  <div id="jobs"></div>
+  <div class="shots" tabindex="0" role="group" aria-label="Photos from work">
+    <figure><img loading="lazy" src="img/first-day.webp" alt="Joshua in a three-piece suit outside a J.P. Morgan office" style="object-position:50% 100%"><figcaption>When I got the offer to join J.P. Morgan</figcaption></figure>
+    <figure><img loading="lazy" src="img/summit-stage.webp" alt="Joshua standing in front of the stage at The AI Summit London" style="object-position:50% 12%"><figcaption>The AI Summit London 2026, as an AI Future Leader</figcaption></figure>
+    <figure><img loading="lazy" src="img/kiosk.webp" alt="Joshua talking to a colleague at an AI kiosk" style="object-position:60% 20%"><figcaption>Running an AI kiosk for colleagues</figcaption></figure>
+  </div>
+</section></div>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px);margin-top:36px;padding:0;list-style:none}
+.certs li{border-top:2px solid var(--ink);padding-block:20px 26px}
+.certs p{color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(20px,4vw,56px);margin-top:28px}
+.sub{margin-top:clamp(48px,6vw,80px);font-size:clamp(24px,2.6vw,32px);font-stretch:112%}
+.two p{color:var(--soft)}.two strong{color:var(--ink)}
+@media(max-width:760px){.certs,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap" id="certifications">
+  <h2>Certifications and education</h2>
+  <ul class="certs" id="certs"></ul>
+  <h3 class="sub">Education</h3>
+  <div class="two" id="edu"></div>
+</section>
+
+<style>
+.proj{background:var(--bib)}
+.proj .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px clamp(28px,5vw,72px);align-items:center}
+.proj p{margin-top:18px;max-width:58ch}
+.proj .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:13px 20px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;border:2px solid var(--ink)}
+.btn.b{background:none;color:var(--ink)}
+.btn:hover{text-decoration:underline}
+.proj img{width:100%;border:2px solid var(--ink)}
+@media(max-width:860px){.proj .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="proj"><section class="wrap" id="project"><div class="in">
+  <div>
+    <h2>Sentiment Prompt Analyser</h2>
+    <p>My side project: a web app that reads a message and tells you whether it's positive, negative or neutral, and how sure it is. It uses a transformer model trained on hundreds of millions of social media posts, so it copes well with the way people really type.</p>
+    <p>Built with Python, FastAPI, Hugging Face Transformers, Next.js, TypeScript and Tailwind.</p>
+    <div class="go"><a class="btn" href="https://sentiment.joshuaboladuro.com" target="_blank" rel="noopener">Try it</a><a class="btn b" href="https://github.com/joshuaboladuro/sentiment_prompt_analyser" target="_blank" rel="noopener">See the code</a></div>
+  </div>
+  <img loading="lazy" src="img/sentiment.webp" alt="The Sentiment Prompt Analyser scoring a message">
+</div></section></div>
+
+<style>
+.race{background:var(--sea);color:#fff}
+.race .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(28px,5vw,72px);align-items:center}
+.race .in img{width:100%;aspect-ratio:1/.95;object-fit:cover}
+.race .in p{font-size:19px;margin-top:20px;max-width:34em;color:#dcedf3}
+.nums{display:flex;flex-wrap:wrap;gap:18px 30px;margin-top:32px}
+.nums dt{color:#b9d8e3;font-size:16px}
+.nums dd{font-size:clamp(23px,2.7vw,36px);font-weight:750;font-stretch:118%;line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
+.runs{list-style:none;padding:0;margin:clamp(44px,6vw,76px) 0 0}
+.runs li{display:grid;grid-template-columns:9em minmax(0,1fr) auto;gap:4px 28px;align-items:baseline;border-top:1px solid #4d8194;padding-block:22px}
+.runs .r{font-size:22px;font-weight:750;font-stretch:112%;text-align:right;white-space:nowrap}
+.runs .d{color:#b9d8e3}
+.runs p{color:#dcedf3;margin-top:4px;max-width:60ch}
+@media(max-width:760px){.race .in{grid-template-columns:minmax(0,1fr)}.runs li{grid-template-columns:minmax(0,1fr) auto}.runs .d{grid-column:1/-1}.runs .r{font-size:19px}}
+</style>
+<div class="race"><section class="wrap" id="races">
+  <div class="in">
+    <img loading="lazy" src="img/dorset-coast.webp" width="857" height="813" alt="Joshua laughing mid-stride on a muddy clifftop path above the sea, wearing race number 408">
+    <div>
+      <h2>45 km on two weeks of training</h2>
+      <p>The last two hours were extremely hard. I finished broken, with a severe headache and a resilience I didn't know I had. I've kept running trails, marathons and obstacle races since.</p>
+      <dl class="nums"><div><dt>Distance</dt><dd>45 km</dd></div><div><dt>Climb</dt><dd>1,738 m</dd></div><div><dt>Time</dt><dd>6h 13m</dd></div></dl>
+    </div>
+  </div>
+  <ul class="runs" id="runs"></ul>
+</section></div>
+
+<style>
+.write{list-style:none;padding:0;margin-top:36px}
+.write li{border-top:2px solid var(--ink);padding-block:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:6px clamp(24px,5vw,72px)}
+.write p{color:var(--soft)}
+@media(max-width:760px){.write li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap" id="writing">
+  <h2>What I write about</h2>
+  <ul class="write">
+    <li><h3>You don't need a surgeon to apply a plaster</h3><p>Why sorting an email shouldn't need the biggest model you can get, and how to test a smaller one on your own data.</p></li>
+    <li><h3>Your smartest model shouldn't be doing all the work</h3><p>My preferred agent architecture on one page: a frontier model for the judgement, small models for the legwork.</p></li>
+    <li><h3>Open-weight language models in 2026</h3><p>A guide to 265 models from 55 publishers, each with its size, its licence and a link to the weights.</p></li>
+  </ul>
+  <a class="btn" href="https://www.linkedin.com/in/joshua-boladuro/recent-activity/all/" target="_blank" rel="noopener">Read them on LinkedIn</a>
+</section>
+
+<style>
+.end{background:var(--flag);color:#1c0800}
+.end .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:36px clamp(28px,6vw,96px);align-items:end}
+.end p{font-size:20px;margin-top:18px;max-width:32em}
+.end ul{list-style:none;padding:0;margin-top:30px;font-size:clamp(20px,2.4vw,28px);font-weight:700}
+.end li+li{margin-top:6px}
+.end li a{display:inline-block;padding-block:6px;overflow-wrap:anywhere}
+.end img{width:100%;aspect-ratio:1/1.2;object-fit:cover;object-position:70% 100%}
+.foot{background:var(--ink);color:#c8dbe2;font-size:15px}
+.foot .wrap{padding-block:26px}
+@media(max-width:760px){.end .in{grid-template-columns:minmax(0,1fr)}.end img{max-width:320px}}
+</style>
+<div class="end"><section class="wrap" id="contact"><div class="in">
+  <div>
+    <h2>Say hello</h2>
+    <p>I'm always up for a conversation about small and open-weight models, AI costs, LLM evaluation or agentic systems. Or running.</p>
+    <ul>
+      <li><a href="mailto:joshb971@outlook.com">joshb971@outlook.com</a></li>
+      <li><a href="https://www.linkedin.com/in/joshua-boladuro" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/joshuaboladuro" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+  <img loading="lazy" src="img/summit-welcome.webp" alt="Joshua smiling at the entrance to The AI Summit London">
+</div></section></div>
+<footer class="foot"><div class="wrap">Joshua Boladuro, United Kingdom. This is my personal site and the views on it are my own.</div></footer>
+
+<style>
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--sea);color:var(--ink);overflow-y:auto}
+dialog::backdrop{background:var(--sea)}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(14px,4vw,40px);background:var(--sea);color:#fff}
+.bar button{min-height:44px;padding:8px 18px;background:none;border:2px solid #fff;font-weight:700}
+.bar .x{background:#fff;color:var(--ink)}
+.paper{max-width:880px;margin:18px auto 64px;padding-inline:clamp(10px,3vw,24px);perspective:2200px}
+.fold{background:#fff;padding:clamp(24px,5vw,52px);transform-origin:top}
+.fold+.fold{border-top:1px solid #dde6e9}
+dialog[open] .f1{animation:drop .35s ease-out both}
+dialog[open] .f2{animation:unfold .55s .3s cubic-bezier(.3,.8,.4,1) both}
+dialog[open] .f3{animation:unfold .55s .75s cubic-bezier(.3,.8,.4,1) both}
+@keyframes drop{from{transform:translateY(40px) rotate(-1.5deg);opacity:0}}
+@keyframes unfold{from{transform:rotateX(-92deg);filter:brightness(.6)}}
+.cvh{display:grid;grid-template-columns:minmax(0,1fr) 116px;gap:20px;align-items:center}
+.cvh img{width:116px;height:116px;object-fit:cover}
+.cvh h2{font-size:clamp(30px,5vw,46px)}
+.cvh .t{font-size:19px;font-weight:600;margin-top:6px}
+.cvh .c{margin-top:8px;color:var(--soft);font-size:16px;overflow-wrap:anywhere}
+.fold h3{font-size:23px;font-stretch:112%;margin-bottom:12px}
+.fold h3:not(:first-child){margin-top:34px}
+.cvp{margin-top:24px;max-width:68ch}
+.cvj{padding:12px 14px;margin-inline:-14px;transition:background .2s,opacity .2s}
+.cvj h4{margin:0;font-size:18px;line-height:1.3}
+.cvj small{font-size:15px;color:var(--soft);display:block}
+.cvj ul{padding-left:1.1em;margin-top:6px;font-size:16px}
+.cvj.on{background:#d9f0fc}.pick .cvj:not(.on){opacity:.42}
+.sk{display:flex;flex-wrap:wrap;gap:8px}
+.sk button{min-height:44px;padding:6px 14px;background:var(--mist);border:0;font-size:16px;font-weight:600}
+.sk button[aria-pressed=true]{background:var(--ink);color:#fff}
+.hint{font-size:16px;color:var(--soft);margin-bottom:12px;min-height:1.6em}
+@media(max-width:480px){.cvh{grid-template-columns:minmax(0,1fr) 84px;align-items:start}.cvh img{width:84px;height:84px}}
+@media print{@page{margin:12mm}body>*:not(dialog){display:none!important}dialog{position:static;height:auto;overflow:visible;background:#fff}.bar,.hint{display:none}.paper{margin:0;padding:0;max-width:none}.fold{padding:0 0 10px;border:0!important;animation:none!important}body{font-size:12px}.cvj{break-inside:avoid;padding-block:5px;opacity:1!important;background:none!important}.cvj ul,.cvj small,.sk button,.cvh .c{font-size:11.5px}.sk button{min-height:0;padding:2px 8px;background:none!important;color:#000!important;border:1px solid #bbb}.fold h3{font-size:16px;margin-bottom:4px;break-after:avoid}.fold h3:not(:first-child){margin-top:12px}.cvh h2{font-size:28px}.cvh img{width:84px;height:84px}.cvp{margin-top:10px;max-width:none}}
+</style>
+<dialog id="cv" aria-label="Joshua Boladuro's CV">
+  <div class="bar"><strong>My CV</strong><span><button id="print" hidden>Save as PDF</button> <button class="x" id="close">Close</button></span></div>
+  <div class="paper" id="paper">
+    <div class="fold f1">
+      <div class="cvh"><div><h2>Joshua Boladuro</h2><p class="t">AI Engineer, JPMorganChase</p><p class="c">United Kingdom<br>joshb971@outlook.com<br>linkedin.com/in/joshua-boladuro<br>github.com/joshuaboladuro</p></div><img src="img/portrait.webp" alt="Portrait of Joshua"></div>
+      <p class="cvp">AI Engineer specialising in small and open-weight language models: evaluating them, configuring them, and replacing large models wherever a smaller one meets the quality bar. Over three years at JPMorganChase across product ownership, data engineering and AI engineering, after starting full-time work in NHS finance at 18.</p>
+      <h3 style="margin-top:30px">Skills</h3>
+      <p class="hint" id="hint" aria-live="polite">Tap a skill to see where I've used it.</p>
+      <div class="sk" id="skills"></div>
+    </div>
+    <div class="fold f2"><h3>Experience</h3><div id="cvjobs"></div></div>
+    <div class="fold f3"><h3>Project</h3><div class="cvj" data-k="Python|Hugging Face|FastAPI|TypeScript|Next.js|Machine learning"><h4>Sentiment Prompt Analyser</h4><small>sentiment.joshuaboladuro.com</small><ul><li>Web app that classifies text as positive, negative or neutral with a confidence score, using a transformer model.</li></ul></div>
+      <h3>Education</h3><div id="cvedu"></div>
+      <h3>Certifications</h3><div id="cvcerts"></div>
+      <h3>Outside work</h3><div class="cvj"><ul><li>Trail and road marathons, including a 45 km Dorset coast trail race and the Isle of Wight Marathon. Finished a Spartan Beast.</li></ul></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const jobs=[
+ ['Artificial Intelligence Engineer','JPMorganChase','Mar 2026 to now',['Research, evaluate and implement small language models, replacing large ones on suitable workloads to cut cost and latency while keeping quality.','Benchmark and select models, matching each task to the smallest one that meets the quality bar.','Developed and optimised an AI-powered employee chatbot built around agentic AI.','Work on LLM evaluation workflows and conversation analytics to improve how people use it.','Contribute to orchestration and enterprise-scale chatbot infrastructure using Python, APIs and AWS.'],'Python|AWS|Agentic AI|LLM evaluation|Small language models|Generative AI'],
+ ['Global AI Ambassador','JPMorganChase','Feb 2026 to now',['Selected to promote AI awareness and responsible use across the firm.','Demonstrated the latest AI tools to thousands of employees globally.','Run sessions and answer questions as teams get started with AI, linking engineers and end users.'],'Agentic AI|Generative AI'],
+ ['Data Engineer','JPMorganChase','Oct 2024 to Mar 2026',['Built and maintained data pipelines and transformations for analytics-ready datasets.','Used Python, Databricks, PySpark, SQL and AWS for efficient ETL workflows.','Improved data quality and performance to give modern AI systems a solid base.'],'Python|AWS|SQL|PySpark|Databricks|ETL'],
+ ['Junior Product Owner','JPMorganChase','Sep 2023 to Oct 2024',['Worked as a Junior Product Owner on a firm-wide Real Estate data product.','Delivered features that made it easier to use across the firm.','Analysed usage statistics to drive improvements, and presented roadmaps to senior management.','Joined the global team offsite in Dallas, Texas.'],'Product ownership|Data analysis'],
+ ['Financial Analyst','NHS','Dec 2021 to Aug 2023',['Supported NHS finance through management accounting and stakeholder engagement.','Went straight from school into a full-time role, building commercial discipline and a strong work ethic.'],'Data analysis']];
+const certs=[['GitHub Copilot','GitHub','December 2026'],['Azure AI Fundamentals','Microsoft','November 2025'],['Databricks Fundamentals','Databricks','October 2025'],['AWS Certified Cloud Practitioner','Amazon Web Services','September 2025']];
+const edu=[['University of Exeter','Data Science with Software Engineering, Technology Degree Apprenticeship','First Class Honours','Sep 2023 to May 2027'],['Wilmslow High School','A levels in Computer Science, Business Studies and Mathematics','AAB','Sep 2019 to Jun 2021'],['Coleg Cambria','Digital Marketing','Passed','Sep 2021 to Jun 2022']];
+const runs=[['October 2026','Isle of Wight Marathon','The full 42.2 km.','5:20:08'],['July 2026','Snowdonia trail run','Up the mountain and back down on my birthday with a group of friends, then a swim.','Finished'],['May 2024','Spartan Beast','21 km with 30 obstacles in the way.','Finished'],['February 2024','Dorset coast trail marathon','Race number 408, in the rain, along the cliffs.','6h 13m']];
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+$('jobs').innerHTML=jobs.map(j=>`<article class="job"><div><p class="when">${j[2]}</p><p class="where">${j[1]}</p></div><div><h3>${j[0]}</h3><ul>${li(j[3])}</ul></div></article>`).join('');
+$('certs').innerHTML=certs.map(c=>`<li><h3>${c[0]}</h3><p>${c[1]}, ${c[2]}</p></li>`).join('');
+$('edu').innerHTML=edu.map(e=>`<div><h3>${e[0]}</h3><p>${e[1]}</p><p><strong>${e[2]}</strong></p><p>${e[3]}</p></div>`).join('');
+$('runs').innerHTML=runs.map(r=>`<li><span class="d">${r[0]}</span><div><h3>${r[1]}</h3><p>${r[2]}</p></div><span class="r">${r[3]}</span></li>`).join('');
+$('cvjobs').innerHTML=jobs.map(j=>`<div class="cvj" data-k="${j[4]}"><h4>${j[0]}, ${j[1]}</h4><small>${j[2]}</small><ul>${li(j[3])}</ul></div>`).join('');
+$('cvedu').innerHTML=edu.map(e=>`<div class="cvj"><h4>${e[0]}</h4><small>${e[3]}</small>${e[1]}. ${e[2]}.</div>`).join('');
+$('cvcerts').innerHTML=certs.map(c=>`<div class="cvj"><h4>${c[0]}</h4><small>${c[1]}, ${c[2]}</small></div>`).join('');
+const cv=$('cv'),paper=$('paper'),all=[...paper.querySelectorAll('[data-k]')];
+const names=['Small language models','LLM evaluation','Agentic AI','Generative AI','Machine learning','Python','SQL','PySpark','Databricks','AWS','ETL','Hugging Face','FastAPI','TypeScript','Next.js','Data analysis','Product ownership'];
+$('skills').innerHTML=names.map(n=>`<button type="button" aria-pressed="false">${n}</button>`).join('');
+$('skills').onclick=e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';
+ for(const x of $('skills').children)x.setAttribute('aria-pressed',x===b&&on);
+ paper.classList.toggle('pick',on);let n=[];
+ for(const a of all){const hit=on&&a.dataset.k.split('|').includes(b.textContent);a.classList.toggle('on',hit);if(hit)n.push(a.querySelector('h4').textContent)}
+ $('hint').textContent=on?`${b.textContent}: ${n.join('; ')}.`:"Tap a skill to see where I've used it."};
+const show=()=>{if(!cv.open){cv.showModal();cv.scrollTop=0;document.documentElement.style.overflow='hidden'}};
+$('open').onclick=()=>{location.hash='cv';show()};
+$('close').onclick=()=>cv.close();
+cv.onclose=()=>{document.documentElement.style.overflow='';if(location.hash==='#cv')history.replaceState(null,'',location.pathname+location.search);$('open').focus({preventScroll:true})};
+if(location.hash==='#cv')show();
+if(self===top){$('print').hidden=false;$('print').onclick=()=>print()}
+}
+</script>
+</body>
+</html>
