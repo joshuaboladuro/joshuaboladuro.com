@@ -13,14 +13,14 @@
 <meta property="og:description" content="My CV, my work on small language models and evals, and the races I run.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Joshua Boladuro","url":"https://joshuaboladuro.com/","image":"https://joshuaboladuro.com/img/jpmorgan.webp","jobTitle":"AI Engineer","worksFor":{"@type":"Organization","name":"JPMorganChase"},"knowsAbout":["Small language models","Open-weight models","LLM evaluation","Agentic AI"],"sameAs":["https://www.linkedin.com/in/joshua-boladuro","https://github.com/joshuaboladuro"]}}</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap">
 <style>
 :root{color-scheme:light;--chalk:#fff;--mist:#edf0f1;--ink:#121a30;--soft:#535c6e;--sea:#17213d;--bib:#8fd3f7;--flag:#0a78c2;--line:#cfd5d9}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--chalk);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--chalk);color:var(--ink);font:17px/1.55 Figtree,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
-h1,h2{font-stretch:118%;font-weight:750;letter-spacing:-.022em;line-height:1.03;text-wrap:balance}
+h1,h2{font-weight:700;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
 h2{font-size:clamp(32px,4.6vw,52px)}
 h3{font-size:21px;line-height:1.25;font-weight:700}
 a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1.5px}
@@ -35,34 +35,35 @@ section.wrap{padding-block:clamp(64px,9vw,120px)}
 <body>
 
 <style>
-.hero{position:relative;background:#d5d9da url(img/hero.webp) right 22%/cover no-repeat;color:var(--ink)}
-.hero .wrap{min-height:clamp(600px,56vw,880px);display:flex;flex-direction:column}
+.hero{position:relative;background:#eef1f2 url(img/hero.webp) right 20%/cover no-repeat;color:var(--ink)}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:min(150px,20%);background:linear-gradient(rgb(255 255 255/0),#fff);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;min-height:clamp(620px,57vw,960px);display:flex;flex-direction:column}
 .hero nav{display:flex;gap:4px 26px;flex-wrap:wrap;padding-block:20px;font-weight:650;font-size:16px}
 .hero nav a{text-decoration:none;padding-block:10px}
 .hero nav a:hover{text-decoration:underline}
-.hero .say{margin-block:auto;width:36%;padding-bottom:56px}
-h1{font-size:clamp(44px,5.6vw,84px)}
+.hero .say{margin-block:auto;width:34%;padding-bottom:56px}
+h1{font-size:clamp(50px,6.2vw,96px)}
 .hero .lead{font-size:clamp(18px,1.55vw,22px);line-height:1.45;margin-top:20px;font-weight:500}
 .hero .me{display:none}
 .sheet{display:block;width:min(100%,430px);margin-top:32px;padding:0;border:0;background:none;text-align:left;color:var(--ink);transform:rotate(-1.6deg);transition:transform .25s;filter:drop-shadow(0 14px 18px rgb(18 26 48/.3))}
 .sheet:hover{transform:rotate(0) translateY(-4px)}
 .sheet>span{display:block;background:#fff;padding:20px 22px 18px}
-.sheet .top{border-bottom:1px solid #d9dde1;background:linear-gradient(#fff 70%,#eff1f3)}
-.sheet .low{background:linear-gradient(#eaedf0,#fff 34%);display:flex;justify-content:space-between;align-items:center;gap:12px}
-.sheet b{display:block;font-size:22px;font-stretch:112%;line-height:1.2}
+.sheet .top{border-radius:14px 14px 0 0;border-bottom:1px solid #d9dde1;background:linear-gradient(#fff 70%,#eff1f3)}
+.sheet .low{border-radius:0 0 14px 14px;background:linear-gradient(#eaedf0,#fff 34%);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sheet b{display:block;font-size:30px;line-height:1.2}
 .sheet i{font-style:normal;color:var(--soft);font-size:16px}
-.sheet em{font-style:normal;font-weight:700;background:var(--flag);color:#fff;padding:12px 20px;font-size:18px;white-space:nowrap}
-@media(max-width:1080px){.hero{background:var(--sea);color:#fff}.hero .wrap{min-height:0}.hero nav{position:absolute;inset:0 0 auto;padding:8px clamp(18px,4vw,48px);z-index:1;color:var(--ink);gap:0 14px;font-size:15px;flex-wrap:nowrap;justify-content:space-between}.hero .me{display:block;margin-inline:calc(-1*clamp(18px,4vw,48px))}.hero .me img{width:100%;max-height:74vh;object-fit:cover;object-position:50% 20%}.hero .say{width:auto;margin:0;padding-block:32px 48px}.hero .lead{color:#d9e1ee;font-weight:400;max-width:34em}}
+.sheet em{border-radius:999px;font-style:normal;font-weight:700;background:var(--flag);color:#fff;padding:12px 20px;font-size:18px;white-space:nowrap}
+@media(max-width:1080px){.hero{background:#fff}.hero::after{display:none}.hero .wrap{min-height:0}.hero nav{position:absolute;inset:0 0 auto;padding:8px clamp(18px,4vw,48px);z-index:1;gap:0 14px;font-size:15px;flex-wrap:nowrap;justify-content:space-between}.hero .me{display:block;position:relative;margin-inline:calc(-1*clamp(18px,4vw,48px))}.hero .me::after{content:"";position:absolute;inset:auto 0 0;height:26%;background:linear-gradient(rgb(255 255 255/0),#fff)}.hero .me img{width:100%;max-height:74vh;object-fit:cover;object-position:50% 20%}.hero .say{width:auto;margin:-14px 0 0;padding-block:0 28px;position:relative}.hero .lead{font-weight:400;max-width:34em}}
 </style>
 <header class="hero">
   <div class="wrap">
     <nav aria-label="Main"><a href="#work">Work</a><a href="#community">Community</a><a href="#project">Project</a><a href="#races">Races</a><a href="#contact">Contact</a></nav>
-    <figure class="me"><img src="img/hero-phone.webp" width="971" height="810" alt="Joshua in a navy suit, smiling and pointing up at the JPMorgan sign"></figure>
+    <figure class="me"><img src="img/hero-phone.webp" width="1300" height="1065" alt="Joshua in a navy suit, smiling and pointing up at the JPMorgan sign"></figure>
     <div class="say">
       <h1>Joshua Boladuro</h1>
       <p class="lead">I'm an AI Engineer at JPMorganChase. I find where a small language model can do the job of a large one, and run the evals that prove it.</p>
       <button class="sheet" id="open" aria-haspopup="dialog">
-        <span class="top"><b>Curriculum vitae</b><i>Joshua Boladuro, AI Engineer</i></span>
+        <span class="top"><b>CV</b><i>Joshua Boladuro, AI Engineer</i></span>
         <span class="low"><i>Tap to unfold it</i><em>See my CV</em></span>
       </button>
     </div>
@@ -75,9 +76,9 @@ h1{font-size:clamp(44px,5.6vw,84px)}
 .does svg{display:block;width:100%;max-width:230px;height:auto;margin-bottom:18px}
 .does p{color:var(--soft);margin-top:6px}
 .path{margin-top:clamp(48px,6vw,80px)}
-.path h3{font-size:clamp(22px,2.4vw,30px);font-stretch:112%}
-.bar3{display:grid;grid-template-columns:13fr 17fr 10fr;gap:4px;margin-top:22px;padding:0;list-style:none}
-.bar3 li{padding:18px 18px 20px;color:#fff;background:var(--sea)}
+.path h3{font-size:clamp(22px,2.4vw,30px);}
+.bar3{display:grid;grid-template-columns:13fr 17fr 10fr;gap:6px;margin-top:22px;padding:0;list-style:none}
+.bar3 li{border-radius:14px;padding:18px 18px 20px;color:#fff;background:var(--sea)}
 .bar3 li:nth-child(1){background:var(--mist);color:var(--ink)}.bar3 li:nth-child(2){background:var(--bib);color:var(--ink)}
 .bar3 b{display:block;font-size:19px;line-height:1.25}
 .bar3 span{display:block;font-size:16px;margin-top:4px}
@@ -96,11 +97,11 @@ h1{font-size:clamp(44px,5.6vw,84px)}
 </section>
 
 <style>
-.work{background:var(--mist)}
+.work{background:linear-gradient(#fff,var(--mist) 22%,var(--mist) 78%,#fff)}
 .wk{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,.75fr);gap:36px clamp(28px,5vw,72px);align-items:start;margin-top:40px}
-.wk figure{position:sticky;top:32px}
-.wk figure img{width:100%;aspect-ratio:.72;object-fit:cover;object-position:50% 100%}
-.job{padding-block:26px 30px;border-top:2px solid var(--ink)}
+.wk figure+figure{margin-top:32px}
+.wk figure img{width:100%;border-radius:18px;aspect-ratio:.72;object-fit:cover;object-position:50% 100%}
+.job{padding-block:26px 30px;border-top:1px solid var(--line)}
 .job .when{font-weight:600}
 .job .where{color:var(--soft)}
 .job h3{font-size:24px}
@@ -108,22 +109,22 @@ h1{font-size:clamp(44px,5.6vw,84px)}
 .job li+li{margin-top:6px}
 .job li::marker{color:var(--flag)}
 figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
-@media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr)}.wk figure{position:static;order:-1}.wk figure img{aspect-ratio:1/1.05}}
+@media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr)}.wk .ph{order:-1;display:grid;grid-template-columns:1fr 1fr;gap:14px}.wk figure+figure{margin:0}.wk figure img{aspect-ratio:.8}}
 </style>
 <div class="work"><section class="wrap" id="work">
   <h2>Where I've worked</h2>
   <div class="wk"><div id="jobs"></div>
-  <figure><img loading="lazy" src="img/first-day.webp" width="792" height="1000" alt="Joshua in a three-piece suit outside a J.P. Morgan office"><figcaption>When I got the offer to join J.P. Morgan</figcaption></figure></div>
+  <div class="ph"><figure><img loading="lazy" src="img/first-day.webp" width="792" height="1000" alt="Joshua in a three-piece suit outside a J.P. Morgan office"><figcaption>When I got the offer to join J.P. Morgan</figcaption></figure><figure><img loading="lazy" src="img/dallas.webp" width="435" height="580" alt="Joshua smiling in a black cowboy hat in Texas"><figcaption>In Texas for my global team's offsite in Dallas</figcaption></figure></div></div>
 </section></div>
 
 <style>
-.comm{background:var(--sea);color:#fff}
+.comm{background:linear-gradient(#fff,#e2f1fb 26%,#e2f1fb 74%,#fff)}
 .comm .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(28px,5vw,72px);align-items:end}
-.comm .top p{font-size:19px;color:#d9e1ee;max-width:34em}
+.comm .top p{font-size:19px;color:var(--soft);max-width:34em}
 .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(32px,4vw,52px)}
-.pics img{width:100%;aspect-ratio:.82;object-fit:cover}
+.pics img{width:100%;border-radius:18px;aspect-ratio:.82;object-fit:cover}
 .pics h3{margin-top:18px}
-.pics p{color:#d9e1ee;margin-top:6px}
+.pics p{color:var(--soft);margin-top:6px}
 .pics a{display:inline-block;padding-block:8px;font-weight:650}
 @media(max-width:760px){.comm .top,.pics{grid-template-columns:minmax(0,1fr)}.pics{gap:36px}.pics img{aspect-ratio:1}}
 </style>
@@ -132,16 +133,16 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
   <div class="pics">
     <div><img loading="lazy" src="img/summit-stage.webp" alt="Joshua in front of the stage at The AI Summit London" style="object-position:50% 8%"><h3>AI Future Leader</h3><p>Chosen as an AI Future Leader at The AI Summit London 2026, with two days of talks and hands-on labs.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7472223864404660226/" target="_blank" rel="noopener">Read my post on the summit</a></div>
     <div><img loading="lazy" src="img/kiosk.webp" alt="Joshua talking to a colleague at the AI desk" style="object-position:50% 12%"><h3>Global AI Ambassador</h3><p>I've shown the latest AI tools to thousands of colleagues around the world, and helped run an AI desk at J.P. Morgan where people could learn to use AI in their own work.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7447938583060967424/" target="_blank" rel="noopener">Read my post on the AI desk</a></div>
-    <div><img loading="lazy" src="img/summit-welcome.webp" alt="Joshua smiling at the entrance to The AI Summit London" style="object-position:80% 60%"><h3>AI events</h3><p>I travel to AI events to hear what others are building. If you'll be at one too, come and say hello.</p><a href="#contact">Get in touch</a></div>
+    <div><img loading="lazy" src="img/demofest.webp" alt="Joshua in front of the stage at DemoFest" style="object-position:50% 40%"><h3>AI events</h3><p>I travel to events like DemoFest and The AI Summit to hear what others are building. If you'll be at one too, come and say hello.</p><a href="#contact">Get in touch</a></div>
   </div>
 </section></div>
 
 <style>
 .certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px);margin-top:36px;padding:0;list-style:none}
-.certs li{border-top:2px solid var(--ink);padding-block:20px 26px}
+.certs li{border-top:1px solid var(--line);padding-block:20px 26px}
 .certs p{color:var(--soft)}
 .two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(20px,4vw,56px);margin-top:28px}
-.sub{margin-top:clamp(48px,6vw,80px);font-size:clamp(24px,2.6vw,32px);font-stretch:112%}
+.sub{margin-top:clamp(48px,6vw,80px);font-size:clamp(24px,2.6vw,32px);}
 .two p{color:var(--soft)}.two strong{color:var(--ink)}
 @media(max-width:760px){.certs,.two{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -153,17 +154,17 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 </section>
 
 <style>
-.proj{background:var(--mist)}
+.proj{background:linear-gradient(#fff,var(--mist) 16%,var(--mist) 84%,#fff)}
 .proj .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px clamp(28px,5vw,72px);align-items:center}
 .proj p{margin-top:18px;max-width:58ch}
 .proj .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-block;padding:13px 20px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;border:2px solid var(--ink)}
+.btn{border-radius:999px;display:inline-block;padding:13px 20px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;border:2px solid var(--ink)}
 .btn.b{background:none;color:var(--ink)}
 .btn:hover{text-decoration:underline}
-.proj img{display:block;width:100%;height:auto;border:2px solid var(--ink)}
+.proj img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 10px 34px rgb(18 26 48/.13)}
 .proj .study{align-items:start;margin-top:26px}.proj .study p:first-child{margin-top:0}.proj .study div img{margin-top:32px}
 .tech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,3.4vw,48px);margin:26px 0 0}
-.tech div{border-top:2px solid var(--ink);padding-top:14px}.tech dt{font-weight:750;font-size:20px}.tech dd{margin:8px 0 0}
+.tech div{border-top:1px solid var(--line);padding-top:14px}.tech dt{font-weight:750;font-size:20px}.tech dd{margin:8px 0 0}
 @media(max-width:860px){.proj .in{grid-template-columns:minmax(0,1fr)}.tech{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.tech{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -200,7 +201,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 
 <style>
 .write{list-style:none;padding:0;margin-top:36px}
-.write li{border-top:2px solid var(--ink);padding-block:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px clamp(24px,5vw,72px)}
+.write li{border-top:1px solid var(--line);padding-block:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px clamp(24px,5vw,72px)}
 .write h3{font-size:24px}
 .write p{color:var(--soft);max-width:66ch}
 .write details p{color:var(--ink);margin-top:14px}
@@ -219,34 +220,29 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
 </section>
 
 <style>
-.race{background:var(--sea);color:#fff}
-.race .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(28px,5vw,72px);align-items:center}
-.race .in img{width:100%;aspect-ratio:1/.95;object-fit:cover}
-.race .in p{font-size:19px;margin-top:20px;max-width:34em;color:#d9e1ee}
-.nums{display:flex;flex-wrap:wrap;gap:18px 30px;margin-top:32px}
-.nums dt{color:#aebcd4;font-size:16px}
-.nums dd{font-size:clamp(23px,2.7vw,36px);font-weight:750;font-stretch:118%;line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
-.runs{list-style:none;padding:0;margin:clamp(44px,6vw,76px) 0 0}
-.runs li{display:grid;grid-template-columns:9em minmax(0,1fr) auto;gap:4px 28px;align-items:baseline;border-top:1px solid #46557d;padding-block:22px}
-.runs .r{font-size:22px;font-weight:750;font-stretch:112%;text-align:right;white-space:nowrap}
-.runs .d{color:#aebcd4}
-.runs p{color:#d9e1ee;margin-top:4px;max-width:60ch}
-@media(max-width:760px){.race .in{grid-template-columns:minmax(0,1fr)}.runs li{grid-template-columns:minmax(0,1fr) auto}.runs .d{grid-column:1/-1}.runs .r{font-size:19px}}
+.race .intro{font-size:19px;color:var(--soft);margin-top:18px;max-width:38em}
+.races{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(32px,4vw,52px)}
+.races img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px}
+.races h3{margin-top:18px}
+.races p{color:var(--soft);margin-top:4px}
+.races strong{display:inline-block;margin-top:12px;padding:5px 14px;border-radius:999px;background:#e2f1fb;color:#075a93;font-size:16px}
+@media(max-width:760px){.races{grid-template-columns:minmax(0,1fr);gap:36px}}
 </style>
 <div class="race"><section class="wrap" id="races">
-  <div class="in">
-    <img loading="lazy" src="img/dorset-coast.webp" width="857" height="813" alt="Joshua laughing mid-stride on a muddy clifftop path above the sea, wearing race number 408">
-    <div>
-      <h2>Outside work, I run</h2>
-      <p>My first was the Dorset Coast Trail Marathon, on two weeks of training. The last two hours were extremely hard. I finished broken, with a severe headache and a resilience I didn't know I had. I've kept going since.</p>
-      <dl class="nums"><div><dt>Distance</dt><dd>45 km</dd></div><div><dt>Climb</dt><dd>1,738 m</dd></div><div><dt>Result</dt><dd>Finished</dd></div></dl>
-    </div>
+  <h2>Outside work, I run</h2>
+  <p class="intro">My first was a 45 km trail marathon on two weeks of training. The last two hours were extremely hard, and I finished with a resilience I didn't know I had.</p>
+  <div class="races">
+    <div><img loading="lazy" src="img/dorset-coast.webp" width="762" height="762" alt="Joshua laughing mid-stride on a clifftop path above the sea, wearing race number 408"><h3>Dorset Coast Trail Marathon</h3><p>February 2024. 45 km and 1,738 m of climbing, in the rain, along the cliffs.</p><strong>Finished</strong></div>
+    <div><img loading="lazy" src="img/spartan.webp" width="771" height="771" alt="Joshua and three friends with their Spartan Beast medals"><h3>21k Spartan Beast</h3><p>May 2024. 21 km with 30 obstacles in the way.</p><strong>Finished</strong></div>
+    <div><img loading="lazy" src="img/isle-of-wight.webp" width="740" height="740" alt="Joshua and a friend at the Isle of Wight race, arms folded and wearing race numbers"><h3>Isle of Wight Trail Marathon</h3><p>October 2026. The full 42.2 km.</p><strong>Finished</strong></div>
   </div>
-  <ul class="runs" id="runs"></ul>
 </section></div>
 
 <style>
-.end{background:var(--bib);color:var(--ink)}
+.end{background:linear-gradient(#fff,#c9e7f8);color:var(--ink)}
+.end .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:36px clamp(28px,6vw,96px);align-items:center}
+.end img{width:100%;border-radius:18px}
+@media(max-width:760px){.end .in{grid-template-columns:minmax(0,1fr)}}
 .end p{font-size:20px;margin-top:18px;max-width:32em}
 .end ul{list-style:none;padding:0;margin-top:30px;font-size:clamp(20px,2.4vw,28px);font-weight:700}
 .end li+li{margin-top:6px}
@@ -264,6 +260,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px;line-height:1.4}
       <li><a href="https://github.com/joshuaboladuro" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
   </div>
+  <img loading="lazy" src="img/london.webp" width="860" height="880" alt="Joshua on a boat on the Thames with Canary Wharf behind him">
 </div></section></div>
 <footer class="foot"><div class="wrap">Joshua Boladuro, United Kingdom. This is my personal site and the views on it are my own.</div></footer>
 
@@ -286,7 +283,7 @@ dialog[open] .f3{animation:unfold .55s .75s cubic-bezier(.3,.8,.4,1) both}
 .cvh h2{font-size:clamp(30px,5vw,46px)}
 .cvh .t{font-size:19px;font-weight:600;margin-top:6px}
 .cvh .c{margin-top:8px;color:var(--soft);font-size:16px;overflow-wrap:anywhere}
-.fold h3{font-size:23px;font-stretch:112%;margin-bottom:12px}
+.fold h3{font-size:23px;margin-bottom:12px}
 .fold h3:not(:first-child){margin-top:34px}
 .cvp{margin-top:24px;max-width:68ch}
 .cvj{padding:12px 14px;margin-inline:-14px;transition:background .2s,opacity .2s}
@@ -330,12 +327,10 @@ const jobs=[
  ['Financial Analyst','NHS','Dec 2021 to Aug 2023',['Supported NHS finance through management accounting and stakeholder engagement.','Went straight from school into a full-time role, building commercial discipline and a strong work ethic.'],'Data analysis']];
 const certs=[['GitHub Copilot','GitHub','December 2026'],['Azure AI Fundamentals','Microsoft','November 2025'],['Databricks Fundamentals','Databricks','October 2025'],['AWS Certified Cloud Practitioner','Amazon Web Services','September 2025']];
 const edu=[['University of Exeter','Data Science with Software Engineering','First Class Honours','Sep 2023 to May 2027'],['Wilmslow High School','A levels in Computer Science, Business Studies and Mathematics','AAB','Sep 2019 to Jun 2021'],['Coleg Cambria','Digital Marketing','Passed','Sep 2021 to Jun 2022']];
-const runs=[['October 2026','Isle of Wight Trail Marathon','The full 42.2 km.'],['May 2024','21k Spartan Beast','21 km with 30 obstacles in the way.'],['February 2024','Dorset Coast Trail Marathon','Race number 408, in the rain, along the cliffs.']];
 const li=a=>a.map(x=>`<li>${x}</li>`).join('');
 $('jobs').innerHTML=jobs.map(j=>`<article class="job"><h3>${j[0]}</h3><p><span class="when">${j[1]}</span>, <span class="where">${j[2]}</span></p><ul>${li(j[3])}</ul></article>`).join('');
 $('certs').innerHTML=certs.map(c=>`<li><h3>${c[0]}</h3><p>${c[1]}, ${c[2]}</p></li>`).join('');
 $('edu').innerHTML=edu.map(e=>`<div><h3>${e[0]}</h3><p>${e[1]}</p><p><strong>${e[2]}</strong></p><p>${e[3]}</p></div>`).join('');
-$('runs').innerHTML=runs.map(r=>`<li><span class="d">${r[0]}</span><div><h3>${r[1]}</h3><p>${r[2]}</p></div><span class="r">Finished</span></li>`).join('');
 $('cvjobs').innerHTML=jobs.map(j=>`<div class="cvj" data-k="${j[4]}"><h4>${j[0]}, ${j[1]}</h4><small>${j[2]}</small><ul>${li(j[3])}</ul></div>`).join('');
 $('cvedu').innerHTML=edu.map(e=>`<div class="cvj"><h4>${e[0]}</h4><small>${e[3]}</small>${e[1]}. ${e[2]}.</div>`).join('');
 $('cvcerts').innerHTML=certs.map(c=>`<div class="cvj"><h4>${c[0]}</h4><small>${c[1]}, ${c[2]}</small></div>`).join('');
