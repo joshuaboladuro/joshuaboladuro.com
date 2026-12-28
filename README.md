@@ -11,6 +11,7 @@ The site is plain HTML and CSS with no framework. A short Python script builds t
 | What | Where |
 | --- | --- |
 | Home page and CV design | `index.html` |
+| The project tour video and its thumbnail | `video/semantic-prompt-analyser-tour.mp4` and `img/tour.webp`, copied from the project's `frontend/public/video` |
 | Jobs and certifications on the home page | `data/cv.json` |
 | The CV and the Education section | `index.html`, edited by hand. New jobs and certifications can be added to the CV, but nothing already there is changed or removed |
 | Facts for search engines and AI assistants | `data/about.md`, published as `llms.txt` |
