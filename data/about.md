@@ -5,7 +5,7 @@
 - He works out which jobs a small language model can do as well as a large one, and runs the evaluations that prove it.
 - He works on an agentic AI chatbot used by employees across JPMorganChase.
 - He is a Global AI Ambassador at JPMorganChase and has demonstrated AI tools to thousands of colleagues.
-- He attended The AI Summit London 2026 as an AI Future Leader.
+- He attended The AI Summit London 2026 as an AI Leader.
 - He has worked on AI products at JPMorganChase since September 2023, in product ownership, data engineering and AI engineering.
 - He built Sentiment Prompt Analyser, with a study of how 20 language models handle sarcasm, idioms and implied meaning: https://sentiment.joshuaboladuro.com
 - He runs ModelShift, a free community for open-weight models: https://modelshift.ai

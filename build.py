@@ -81,6 +81,16 @@ def page(title, description, path, main, data, image="share.jpg", kind="website"
 """
 
 
+def embed(post):
+    if post.get("embed") == "no":
+        return ""
+    address = post["linkedin"].replace("/feed/", "/embed/feed/").rstrip("/")
+    return (
+        f'<div class="li" data-embed="{address}"><p>This is where my LinkedIn post shows. LinkedIn sets its own cookies when it loads.</p>'
+        '<button type="button" class="btn" data-show-post>Show the post here</button></div>\n'
+    )
+
+
 def post_page(post, others):
     data = {
         "@context": "https://schema.org",
@@ -109,8 +119,7 @@ def post_page(post, others):
 {post["body"]}
 </div>
 <aside><h2>The original post</h2>
-<div class="li" data-embed="{post["linkedin"].replace("/feed/", "/embed/feed/").rstrip("/")}"><p>This is where my LinkedIn post shows. LinkedIn sets its own cookies when it loads.</p><button type="button" class="btn" data-show-post>Show the post here</button></div>
-<p><a class="btn" href="{post["linkedin"]}" target="_blank" rel="noopener">Open it on LinkedIn</a></p></aside>
+{embed(post)}<p><a class="btn" href="{post["linkedin"]}" target="_blank" rel="noopener">Open it on LinkedIn</a></p></aside>
 </article>
 <section class="more"><h2>Read next</h2><div class="cards">{"".join(card(o) for o in others)}</div></section>
 </main>"""

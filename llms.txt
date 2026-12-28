@@ -5,7 +5,7 @@
 - He works out which jobs a small language model can do as well as a large one, and runs the evaluations that prove it.
 - He works on an agentic AI chatbot used by employees across JPMorganChase.
 - He is a Global AI Ambassador at JPMorganChase and has demonstrated AI tools to thousands of colleagues.
-- He attended The AI Summit London 2026 as an AI Future Leader.
+- He attended The AI Summit London 2026 as an AI Leader.
 - He has worked on AI products at JPMorganChase since September 2023, in product ownership, data engineering and AI engineering.
 - He built Sentiment Prompt Analyser, with a study of how 20 language models handle sarcasm, idioms and implied meaning: https://sentiment.joshuaboladuro.com
 - He runs ModelShift, a free community for open-weight models: https://modelshift.ai
@@ -16,7 +16,7 @@
 
 - Artificial Intelligence Engineer, JPMorganChase, Mar 2026 to now: Joshua researches, evaluates and implements small language models, and uses them to replace larger ones where they can cut cost and response time without losing quality. He also developed and optimised an agentic AI chatbot for employees, and works on the evaluation, conversation analytics and AWS infrastructure behind it.
 - Data Engineer, JPMorganChase, Oct 2024 to Mar 2026: Joshua built and maintained the data pipelines behind the firm's AI data products, using Python, PySpark, SQL, Databricks and AWS. He also worked with the AI features in Databricks, including Genie and the AI Playground, and improved the quality and performance of the data those systems depend on.
-- Junior Product Owner, JPMorganChase, Sep 2023 to Oct 2024: Joshua worked on an AI real estate product used across the firm, where he delivered features that made it easier to use. He analysed usage statistics to decide what to improve, presented roadmaps to senior management, and travelled to Dallas, Texas, for his global team's offsite.
+- Junior Product Owner, JPMorganChase, Sep 2023 to Oct 2024: Joshua worked on an AI real estate product used across the firm, where he delivered features that made it easier to use. He analysed usage statistics to decide what to improve, presented roadmaps to senior management, and travelled to Dallas, Texas, for business meetings and AI real estate talks.
 - Financial Analyst, NHS, Dec 2021 to Aug 2023: Joshua went straight from school into a full-time finance role at the NHS, where he supported management accounting and worked with its stakeholders.
 
 ## Certifications
@@ -30,12 +30,12 @@
 
 - [Your smartest model shouldn't be doing all the work](https://joshuaboladuro.com/blog/ai-agents-small-models/): How I set up AI agents so that a frontier model makes the decisions and small models do the routine work, with the figures behind it.
 - [You don't need a surgeon to apply a plaster](https://joshuaboladuro.com/blog/small-models-for-simple-tasks/): Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.
-- [Two days at The AI Summit London](https://joshuaboladuro.com/blog/ai-summit-london-2026/): What I took away from The AI Summit London 2026, where I was an AI Future Leader.
+- [Two days at The AI Summit London](https://joshuaboladuro.com/blog/ai-summit-london-2026/): What I took away from The AI Summit London 2026, where I was an AI Leader.
 - [The machine learning books I recommend](https://joshuaboladuro.com/blog/machine-learning-books/): Three books I recommend for learning machine learning properly, what each one is good for, and the one that got me into AI.
 - [Running an AI desk at J.P. Morgan](https://joshuaboladuro.com/blog/ai-desk-at-jp-morgan/): I helped run an AI desk at J.P. Morgan, showing people how to get real use out of AI in their day-to-day work.
 - [My move into AI engineering](https://joshuaboladuro.com/blog/moving-into-ai-engineering/): Product ownership, data engineering and now AI engineering: three roles on AI products at JPMorganChase.
 - [Becoming an AI Ambassador at JPMorganChase](https://joshuaboladuro.com/blog/global-ai-ambassador/): I was selected as an AI Ambassador at JPMorganChase, presenting new AI tools and showing how they fit into real work.
 - [From product to data engineering](https://joshuaboladuro.com/blog/moving-into-data-engineering/): Why I moved from product ownership into data engineering at JPMorganChase, and what I took with me.
 - [45 km on two weeks of training](https://joshuaboladuro.com/blog/45km-trail-marathon/): I finished the 45 km Dorset Coast Trail Marathon on two weeks of training. This is what I learnt.
-- [My business trip to Texas with J.P. Morgan](https://joshuaboladuro.com/blog/business-trip-to-texas/): I travelled to Texas for my global team's offsite in Dallas. These are my highlights from my first months at the firm.
+- [My business trip to Texas with J.P. Morgan](https://joshuaboladuro.com/blog/business-trip-to-texas/): I travelled to Dallas, Texas, for business meetings and AI real estate talks. These are my highlights from my first months at the firm.
 - [My offer to join J.P. Morgan](https://joshuaboladuro.com/blog/joining-jp-morgan/): How I went from working in NHS finance to an offer from J.P. Morgan in technology.
