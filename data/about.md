@@ -8,5 +8,6 @@
 - He attended The AI Summit London 2026 as an AI Future Leader.
 - He has worked on AI products at JPMorganChase since September 2023, in product ownership, data engineering and AI engineering.
 - He built Sentiment Prompt Analyser, with a study of how 20 language models handle sarcasm, idioms and implied meaning: https://sentiment.joshuaboladuro.com
+- He runs ModelShift, a free community for open-weight models: https://modelshift.ai
 - Outside work he runs, and has finished the 45 km Dorset Coast Trail Marathon, the Isle of Wight Trail Marathon and a 21k Spartan Beast.
 - Contact: me@joshuaboladuro.com, https://www.linkedin.com/in/joshua-boladuro, https://github.com/joshuaboladuro
