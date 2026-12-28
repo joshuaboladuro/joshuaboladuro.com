@@ -18,9 +18,44 @@ def read_post(path):
     post = dict(line.split(": ", 1) for line in head.splitlines())
     post.update(slug=path.stem, body=body.strip(), url=f"/blog/{path.stem}/")
     post.setdefault("updated", post["date"])
+    if "{models}" in body:
+        add_models(post)
     words = len(re.sub(r"<[^>]+>", " ", body).split())
-    post["minutes"] = max(1, round(words / 220))
+    post.setdefault("minutes", max(1, round(words / 220)))
     return post
+
+
+def add_models(post):
+    """Fills in the list of models and the counts from data/models.json."""
+    models = json.loads((ROOT / "data" / "models.json").read_text())
+    counts = {
+        "{count}": len(models),
+        "{publishers}": len({m["publisher"] for m in models}),
+        "{added}": sum("added" in m for m in models),
+    }
+    for key in ("summary", "body"):
+        for name, number in counts.items():
+            post[key] = post[key].replace(name, str(number))
+    post["body"] = post["body"].replace("{models}", model_table(models))
+
+
+def model_table(models):
+    rows = []
+    for m in models:
+        name = f'<a href="{m["url"]}">{escape(m["name"])}</a>' if m["url"] else f'<b>{escape(m["name"])}</b>'
+        new = "<mark>New</mark>" if "added" in m else ""
+        total, _, active = m["size"].partition(" (")
+        detail = f'{m["cls"]}, {active.rstrip(")")}' if active else m["cls"]
+        rows.append(
+            f'<tr data-class="{m["cls"]}"><td>{name}<small>{escape(m["publisher"])}{new}</small></td><td>{total}<small>{detail}</small></td>'
+            f'<td>{escape(m["use"])}<small>{m["year"]}</small></td><td>{escape(m["licence"])}</td><td>{m["api"] or "–"}</td></tr>'
+        )
+    return f"""<div class="find" hidden><input id="model-search" type="search" placeholder="Search by model, publisher or licence" aria-label="Search the models">
+<div><button type="button" data-size="" aria-pressed="true">All</button><button type="button" data-size="SLM" aria-pressed="false">Small</button><button type="button" data-size="MLM" aria-pressed="false">Medium</button><button type="button" data-size="LLM" aria-pressed="false">Large</button><output id="model-count">{len(models)} models</output></div></div>
+<table class="models"><thead><tr><th>Model</th><th>Parameters</th><th>Use</th><th>Licence</th><th>API</th></tr></thead><tbody>
+{"".join(chr(10) + row for row in rows).strip()}
+</tbody></table>
+<script src="/site/models.js" defer></script>"""
 
 
 def nice(day):

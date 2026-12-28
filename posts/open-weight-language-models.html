@@ -1,0 +1,38 @@
+title: Open-weight language models in 2026: the full list, compared
+date: 2026-11-30
+updated: 2026-12-28
+summary: {count} open-weight language models from {publishers} publishers in one searchable list, with real sizes, licences and where to run each one. Now includes Amazon Ergo, Qwen4 and Mistral 5.
+image: open-weight-guide
+alt: Three pages of Joshua Boladuro's guide to open-weight language models, with the cover showing 265 models from 55 publishers
+linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7533092953028734976/
+topics: Open-weight models, Small language models, LLM evaluation
+minutes: 5
+---
+<p>At the end of November I went through the open-weight language models you could download in 2026 and put them in one guide. It had 265 models from 55 publishers. New ones have come out since, so I've brought the list up to date here. It now has {count} models from {publishers} publishers.</p>
+<p>You can <a href="#models">search the full list</a>, or open <a href="/files/open-weight-language-models-november-2026.pdf">my original guide as a PDF</a>.</p>
+<h2>What's new since November</h2>
+<p>I checked every publisher in the guide again on 28 December 2026 and added {added} models. These are the ones I'd look at first.</p>
+<ul>
+<li><b>Amazon Ergo</b> is the first open-weight language model Amazon has built itself. It came out on 1 December, the day after I posted the guide. It has 1.1 trillion parameters, with 55 billion active for each token, and it's made for coding agents.</li>
+<li><b>Qwen4-35B-A3B</b> from Alibaba only uses 3 billion parameters for each token. It got all 64 questions right in <a href="/blog/small-models-for-simple-tasks/">my own test of 20 models</a>.</li>
+<li><b>Mistral 5 Nano and Mistral 5 Flash</b> are out as previews. Nano has 95 billion parameters with 6.7 billion active, which Mistral says is small enough to serve on a single GPU.</li>
+<li><b>GLM-5.4</b> from Z.ai is its new flagship, at 754 billion parameters.</li>
+<li><b>Muse Glimmer 1.5</b> from Meta has 30 billion parameters and an Apache 2.0 licence. It also got full marks in my test.</li>
+</ul>
+<h2>What is an open-weight model?</h2>
+<p>An open-weight model is one where you can download the trained model itself and run it on your own hardware. With a closed model, such as the ones behind ChatGPT or Claude, you can only use it through the company's app or API.</p>
+<p>Open weight isn't the same as open source. Most publishers share the weights but not the training data, and the licence decides what you can do with them. Apache 2.0 and MIT let you use a model commercially with few conditions. Others have limits, so read the licence before you build on one.</p>
+<h2>How do you choose one?</h2>
+<ol>
+<li><b>Start with your job, not the model.</b> Collect 30 to 50 real examples of it, with the answers you'd accept.</li>
+<li><b>Check the licence.</b> It can rule a model out before you spend any time on it.</li>
+<li><b>Try a small one first.</b> If it passes on your examples, you've saved money. If it doesn't, move up a size.</li>
+<li><b>Look at the active parameters.</b> A mixture of experts model only uses part of itself for each token, so a big model can still be quick. You need the memory for all of it though.</li>
+</ol>
+<p>I've explained how I run that test in <a href="/blog/small-models-for-simple-tasks/">You don't need a surgeon to apply a plaster</a>.</p>
+<h2 id="models">All {count} open-weight language models</h2>
+<p>SLM means a small language model, under 10 billion parameters. MLM is my own label for the medium ones, from 10 to 100 billion. LLM is anything above that. Each name links to the model's page on Hugging Face.</p>
+{models}
+<h2>Where the figures come from</h2>
+<p>Sizes come from the model files or the publisher's own model card, because the number in a name is often not the real size. Licences come from the model cards too. The API column shows a provider I found that runs the model for you, and a dash means I didn't find one. I last checked the November models on 30 November 2026 and the ones marked new on 28 December 2026.</p>
+<p>If I've missed one or got something wrong, <a href="mailto:me@joshuaboladuro.com">let me know</a> and I'll fix it.</p>

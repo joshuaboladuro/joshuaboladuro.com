@@ -29,6 +29,7 @@
 ## Blog posts
 
 - [Your smartest model shouldn't be doing all the work](https://joshuaboladuro.com/blog/ai-agents-small-models/): How I set up AI agents so that a frontier model makes the decisions and small models do the routine work, with the figures behind it.
+- [Open-weight language models in 2026: the full list, compared](https://joshuaboladuro.com/blog/open-weight-language-models/): 286 open-weight language models from 57 publishers in one searchable list, with real sizes, licences and where to run each one. Now includes Amazon Ergo, Qwen4 and Mistral 5.
 - [You don't need a surgeon to apply a plaster](https://joshuaboladuro.com/blog/small-models-for-simple-tasks/): Small models can handle a lot of everyday AI work for far less money. Here is what my own test showed, and how to run one on your data.
 - [Two days at The AI Summit London](https://joshuaboladuro.com/blog/ai-summit-london-2026/): What I took away from The AI Summit London 2026, where I was an AI Leader.
 - [The machine learning books I recommend](https://joshuaboladuro.com/blog/machine-learning-books/): Three books I recommend for learning machine learning properly, what each one is good for, and the one that got me into AI.
