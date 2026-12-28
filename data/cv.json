@@ -103,14 +103,12 @@
     {
       "place": "Wilmslow High School",
       "course": "A levels in Computer Science, Business Studies and Mathematics",
-      "result": "AAB",
-      "dates": "Sep 2019 to Jun 2021"
+      "result": "AAB"
     },
     {
       "place": "Coleg Cambria",
       "course": "Digital Marketing",
-      "result": "Passed",
-      "dates": "Sep 2021 to Jun 2022"
+      "result": "Passed"
     }
   ]
 }

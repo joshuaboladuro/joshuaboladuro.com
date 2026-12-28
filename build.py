@@ -168,6 +168,9 @@ def related(post, posts):
 
 
 def build_home(posts, cv):
+    def when(entry, tag):
+        return f"<{tag}>{entry['dates']}</{tag}>" if entry.get("dates") else ""
+
     def points(job):
         return "<ul>" + "".join(f"<li>{p}</li>" for p in job["points"]) + "</ul>"
 
@@ -179,13 +182,13 @@ def build_home(posts, cv):
     text = fill(text, "certs", "".join(
         f'<li><h3>{c["name"]}</h3><p>{c["issuer"]}, {c["date"]}</p></li>' for c in cv["certifications"]))
     text = fill(text, "edu", "".join(
-        f'<div><h3>{e["place"]}</h3><p>{e["course"]}</p><p><strong>{e["result"]}</strong></p><p>{e["dates"]}</p></div>'
+        f'<div><h3>{e["place"]}</h3><p>{e["course"]}</p><p><strong>{e["result"]}</strong></p>{when(e, "p")}</div>'
         for e in cv["education"]))
     text = fill(text, "cvjobs", "".join(
         f'<div class="cvj" data-k="{"|".join(j["skills"])}"><h4>{j["title"]}, {j["company"]}</h4>'
         f'<small>{j["dates"]}</small>{points(j)}</div>' for j in cv["jobs"]))
     text = fill(text, "cvedu", "".join(
-        f'<div class="cvj"><h4>{e["place"]}</h4><small>{e["dates"]}</small>{e["course"]}. {e["result"]}.</div>'
+        f'<div class="cvj"><h4>{e["place"]}</h4>{when(e, "small")}{e["course"]}. {e["result"]}.</div>'
         for e in cv["education"]))
     text = fill(text, "cvcerts", "".join(
         f'<div class="cvj"><h4>{c["name"]}</h4><small>{c["issuer"]}, {c["date"]}</small></div>'

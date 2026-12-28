@@ -38,3 +38,5 @@ To update the model list, check each publisher on Hugging Face for new language 
 To add a blog post, copy a file in `posts/` and change the lines at the top. `date` is when it first went on LinkedIn, `updated` is when it went on this site and `linkedin` links to the original. Covers are real photos or simple drawings in the site's colours.
 
 On the site, say "open-weight models" rather than Hugging Face, because readers kept asking what Hugging Face is. The only exception is its name as a publisher in the model list.
+
+School and college entries have no dates, on purpose. Jobs keep theirs.
