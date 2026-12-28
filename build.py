@@ -168,9 +168,6 @@ def related(post, posts):
 
 
 def build_home(posts, cv):
-    def when(entry, tag):
-        return f"<{tag}>{entry['dates']}</{tag}>" if entry.get("dates") else ""
-
     text = (ROOT / "index.html").read_text()
     text = fill(text, "latest", "".join(card(p) for p in posts[:3]))
     text = fill(text, "jobs", "".join(
@@ -178,9 +175,6 @@ def build_home(posts, cv):
         f'<span class="where">{j["dates"]}</span></p><p class="story">{j["story"]}</p></article>' for j in cv["jobs"]))
     text = fill(text, "certs", "".join(
         f'<li><h3>{c["name"]}</h3><p>{c["issuer"]}, {c["date"]}</p></li>' for c in cv["certifications"]))
-    text = fill(text, "edu", "".join(
-        f'<div><h3>{e["place"]}</h3><p>{e["course"]}</p>{f"<p><strong>{e['result']}</strong></p>" if e.get("result") else ""}{when(e, "p")}</div>'
-        for e in cv["education"]))
     (ROOT / "index.html").write_text(text)
 
 

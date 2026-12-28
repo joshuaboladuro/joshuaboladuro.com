@@ -92,21 +92,5 @@
       "issuer": "Amazon Web Services",
       "date": "September 2025"
     }
-  ],
-  "education": [
-    {
-      "place": "University of Exeter",
-      "course": "Data Science with Software Engineering"
-    },
-    {
-      "place": "Wilmslow High School",
-      "course": "A levels in Computer Science, Business Studies and Mathematics",
-      "result": "AAB"
-    },
-    {
-      "place": "Coleg Cambria",
-      "course": "Digital Marketing",
-      "result": "Passed"
-    }
   ]
 }

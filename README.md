@@ -11,8 +11,8 @@ The site is plain HTML and CSS with no framework. A short Python script builds t
 | What | Where |
 | --- | --- |
 | Home page and CV design | `index.html` |
-| Jobs, certifications and education on the home page | `data/cv.json` |
-| The CV that opens from the home page | `index.html`, edited by hand. The build and the monthly refresh leave it alone |
+| Jobs and certifications on the home page | `data/cv.json` |
+| The CV and the Education section | `index.html`, edited by hand. New jobs and certifications can be added to the CV, but nothing already there is changed or removed |
 | Facts for search engines and AI assistants | `data/about.md`, published as `llms.txt` |
 | Blog posts | `posts/`, one file each, named after its address |
 | Open-weight model list | `data/models.json`, shown in the open-weight language models post |
