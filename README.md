@@ -16,6 +16,7 @@ The site is plain HTML and CSS with no framework. A short Python script builds t
 | Facts for search engines and AI assistants | `data/about.md`, published as `llms.txt` |
 | Blog posts | `posts/`, one file each, named after its address |
 | Open-weight model list | `data/models.json`, shown in the open-weight language models post |
+| The swipe-through guide | `site/guide.js`, made from the model list on the page, so it updates with it |
 | Blog styles | `blog/blog.css` |
 | Font, cookie banner | `site/`. The words on the cookies page are in `data/cookies.html` |
 | Photos and covers | `img/`, WebP, 700 to 1500 pixels wide |
@@ -36,7 +37,7 @@ Edit the source files, run `build.py` and commit everything it writes. The build
 
 To update the model list, check each publisher on Hugging Face for new language models, add them to `data/models.json` with an `added` date, take the size and licence from the model card, and change the dates in `posts/open-weight-language-models.html`. Leave out anything that can't be confirmed.
 
-To add a blog post, copy a file in `posts/` and change the lines at the top. `date` is when it first went on LinkedIn, `updated` is when it went on this site and `linkedin` links to the original. Covers are real photos or simple drawings in the site's colours.
+To add a blog post, copy a file in `posts/` and change the lines at the top. `date` is when it first went on LinkedIn, `updated` is when it went on this site and `linkedin` links to the original. `said` is the start of the LinkedIn post in its own words, with ` | ` between paragraphs. It fills the preview at the bottom of the page, which opens the post. Add `shared: no` to leave the picture out of the preview, and `caption` for a line under the cover. Covers are real photos or official logos, with a credit in `caption` if someone else took the photo. Don't use the same event's photo on two posts.
 
 On the site, say "open-weight models" rather than Hugging Face, because readers kept asking what Hugging Face is. The only exception is its name as a publisher in the model list.
 

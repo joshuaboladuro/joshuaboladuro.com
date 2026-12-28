@@ -36,7 +36,7 @@ def add_models(post):
     for key in ("summary", "body"):
         for name, number in counts.items():
             post[key] = post[key].replace(name, str(number))
-    post["body"] = post["body"].replace("{models}", model_table(models))
+    post["body"] = post["body"].replace("{models}", model_table(models)).replace("data-guide", f'data-guide="{nice(post["updated"])}"')
 
 
 def model_table(models):
@@ -55,7 +55,8 @@ def model_table(models):
 <table class="models"><thead><tr><th>Model</th><th>Parameters</th><th>Use</th><th>Licence</th><th>API</th></tr></thead><tbody>
 {"".join(chr(10) + row for row in rows).strip()}
 </tbody></table>
-<script src="/site/models.js" defer></script>"""
+<script src="/site/models.js" defer></script>
+<script src="/site/guide.js" defer></script>"""
 
 
 def nice(day):
@@ -117,13 +118,16 @@ def page(title, description, path, main, data, image="share.jpg", kind="website"
 """
 
 
-def embed(post):
-    if post.get("embed") == "no":
-        return ""
-    address = post["linkedin"].replace("/feed/", "/embed/feed/").rstrip("/")
+def linkedin_card(post):
+    """Shows the start of the LinkedIn post, and opens the post when clicked. Nothing loads from LinkedIn until cookies are accepted."""
+    live = "" if post.get("embed") == "no" else f' data-embed="{post["linkedin"].replace("/feed/", "/embed/feed/").rstrip("/")}"'
+    words = "".join(f"<span>{escape(part, False)}</span>" for part in post["said"].split(" | "))
+    picture = "" if post.get("shared") == "no" else f'<img loading="lazy" src="/img/{post["image"]}.webp" alt="{escape(post["alt"])}">'
     return (
-        f'<div class="li" data-embed="{address}"><p>This is where my LinkedIn post shows. LinkedIn sets its own cookies when it loads.</p>'
-        '<button type="button" class="btn" data-show-post>Show the post here</button></div>\n'
+        f'<div class="li"{live}><a class="lipost" href="{post["linkedin"]}" target="_blank" rel="noopener">'
+        '<span class="who"><img loading="lazy" src="/img/portrait.webp" alt="" width="52" height="52">'
+        f'<span><b>Joshua Boladuro</b><small>{nice(post["date"])}</small></span></span>'
+        f'<span class="said">{words}</span>{picture}<span class="open">Open it on LinkedIn</span></a></div>'
     )
 
 
@@ -145,17 +149,18 @@ def post_page(post, others):
     when = f"First shared on LinkedIn on {nice(post['date'])}."
     if post["updated"] != post["date"]:
         when += f" Updated for this site on {nice(post['updated'])}."
+    caption = f'\n<p class="caption">{post["caption"]}</p>' if "caption" in post else ""
     main = f"""<main class="wrap">
 <article class="post">
 <h1>{escape(post["title"], False)}</h1>
 <p class="lead">{escape(post["summary"], False)}</p>
 <p class="meta">By <a href="/">Joshua Boladuro</a>, {post["minutes"]} minute read. {when}</p>
-<img class="cover{" whole" if post.get("shape") == "whole" else ""}" src="/img/{post["image"]}.webp" alt="{escape(post["alt"])}">
+<img class="cover{" whole" if post.get("shape") == "whole" else ""}" src="/img/{post["image"]}.webp" alt="{escape(post["alt"])}">{caption}
 <div class="body">
 {post["body"]}
 </div>
 <aside><h2>The original post</h2>
-{embed(post)}<p><a class="btn" href="{post["linkedin"]}" target="_blank" rel="noopener">Open it on LinkedIn</a></p></aside>
+{linkedin_card(post)}</aside>
 </article>
 <section class="more"><h2>Read next</h2><div class="cards">{"".join(card(o) for o in others)}</div></section>
 </main>"""

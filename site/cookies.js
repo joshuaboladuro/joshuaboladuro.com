@@ -25,7 +25,7 @@
   banner.hidden = true;
   banner.setAttribute("aria-label", "Cookies");
   banner.innerHTML =
-    '<p>Can I use cookies? They let you see my LinkedIn posts on this site, and nothing else. <a href="/cookies/">More about cookies</a></p>' +
+    '<p>Can I use cookies? They let my LinkedIn posts load live on this site, and nothing else. <a href="/cookies/">More about cookies</a></p>' +
     '<div><button type="button" data-choice="accepted">Accept cookies</button><button type="button" data-choice="rejected">Reject cookies</button></div>';
   document.body.append(banner);
 
@@ -47,7 +47,6 @@
 
   document.addEventListener("click", ({ target }) => {
     if (target.closest("[data-cookies]")) banner.hidden = false;
-    if (target.closest("[data-show-post]")) showPosts();
   });
 
   if (saved() === "accepted") showPosts();
