@@ -40,4 +40,4 @@ To add a blog post, copy a file in `posts/` and change the lines at the top. `da
 
 On the site, say "open-weight models" rather than Hugging Face, because readers kept asking what Hugging Face is. The only exception is its name as a publisher in the model list.
 
-School and college entries have no dates, on purpose. On the home page, Exeter shows First Class Honours with 2023 to 2027. The CV wording is Joshua's own. Jobs keep their dates.
+School and college entries have no dates, on purpose. On the home page, Exeter shows First Class Honours with 2023 to 2027. Certifications on the CV have no dates either. The CV wording is Joshua's own. Jobs keep their dates.
