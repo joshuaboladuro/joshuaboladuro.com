@@ -39,4 +39,4 @@ To add a blog post, copy a file in `posts/` and change the lines at the top. `da
 
 On the site, say "open-weight models" rather than Hugging Face, because readers kept asking what Hugging Face is. The only exception is its name as a publisher in the model list.
 
-School and college entries have no dates, on purpose. Jobs keep theirs.
+Education entries have no dates, on purpose. Jobs keep theirs. The Exeter grade goes back on, still with no date, once the degree is awarded in 2027.
