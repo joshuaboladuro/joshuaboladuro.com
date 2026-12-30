@@ -144,23 +144,26 @@ def post_page(post, others):
         "author": PERSON,
         "publisher": PERSON,
         "mainEntityOfPage": f"{SITE}{post['url']}",
-        "sameAs": post["linkedin"],
     }
-    when = f"First shared on LinkedIn on {nice(post['date'])}."
-    if post["updated"] != post["date"]:
-        when += f" Updated for this site on {nice(post['updated'])}."
+    when = original = ""
+    if "linkedin" in post:
+        data["sameAs"] = post["linkedin"]
+        when = f" First shared on LinkedIn on {nice(post['date'])}."
+        if post["updated"] != post["date"]:
+            when += f" Updated for this site on {nice(post['updated'])}."
+        original = f"""
+<aside><h2>The original post</h2>
+{linkedin_card(post)}</aside>"""
     caption = f'\n<p class="caption">{post["caption"]}</p>' if "caption" in post else ""
     main = f"""<main class="wrap">
 <article class="post">
 <h1>{escape(post["title"], False)}</h1>
 <p class="lead">{escape(post["summary"], False)}</p>
-<p class="meta">By <a href="/">Joshua Boladuro</a>, {post["minutes"]} minute read. {when}</p>
+<p class="meta">By <a href="/">Joshua Boladuro</a>, {post["minutes"]} minute read.{when}</p>
 <img class="cover{" whole" if post.get("shape") == "whole" else ""}" src="/img/{post["image"]}.webp" alt="{escape(post["alt"])}">{caption}
 <div class="body">
 {post["body"]}
-</div>
-<aside><h2>The original post</h2>
-{linkedin_card(post)}</aside>
+</div>{original}
 </article>
 <section class="more"><h2>Read next</h2><div class="cards">{"".join(card(o) for o in others)}</div></section>
 </main>"""
